@@ -22,11 +22,11 @@ The full list of items, with detail, follows this schedule.
 
 ### Wed 12/02 (about 3 h): text, first half
 
-- Rob, 30 min: subsection headers throughout.
-- Rob, 30 min: architecture cleanups: reviewer versus inspector, and the org chart said twice.
-- Rob, 30 min: perspective bias: own paragraph, passing mention, or artistic model bias in general. Then write it.
+- ✔ (done 12/03) Subsection headers, in the three long sections.
+- ✔ (done 12/03) Architecture cleanups: reviewer versus inspector, and the org chart said twice.
+- ✔ (decided 12/03: leave as is) Perspective bias: own paragraph, passing mention, or artistic model bias in general.
 - ✔ (done 12/03) Claude (was Rob's): put in the 1-10-100 citation and the professional-workflow sentence with its citations.
-- Rob, 30 min: cost paragraph: state the 90% as Candace's estimate and delete the bracket. Review the repair-loop point; add or drop.
+- 🌗 Cost paragraph: ✔ the 90% is stated and the bracket deleted (12/03). Still open: review the repair-loop point; add or drop.
 - Rob, 30 min: review Claude's first batch of redone figures (the cost ones).
 - Claude: redo the cost figures to Tuesday's decisions: big, black and white compatible, error bars. Includes the `cost_1_10_100` and `cost_retries` changes.
 - Send Candace draft 2.
@@ -115,7 +115,6 @@ Bracketed notes still in the paper:
 - "[Candace: define the two rubric items…]": Candace to define Support Context Understanding and Support Context-Math Connection; the other four only need listing. The note now sits at the end of the system description, just before Performance Demonstration, which is the last spot before rubric scores are first used.
 - "[There are 165 more rated runs available for this paragraph]": with Candace (12/03, goes out with the next update email). If she wants it, the sentence Claude proposes, in place of the bracket: "The same pattern appears in our older August runs, at a smaller size: 40.3% of correct scaffolds yielded a usable illustration, against 18.1% of incorrect ones (150 runs)." If she doesn't, just delete the bracket.
   - The numbers: August, 27 of 67 good scaffolds usable (40.3%) against 15 of 83 bad ones (18.1%), 150 fully rated runs of the 165. September, 34 of 46 (73.9%) against 4 of 61 (6.6%), 107 runs. August ran an earlier pipeline with different agent instructions, so we aren't sure the two are comparable.
-- "[improve estimate or replace with actual numbers]": Candace confirmed on 12/01 that 90% usable with a human in the loop is a good estimate, and we are going with it. The paper's text never states the 90%; it appears only inside the `cost_hitl` picture. Add a sentence saying so, then remove the note.
 - "[any other disclaimers we want here?]"
 
 Also:
@@ -123,10 +122,8 @@ Also:
 - Gemini versus GPT paragraph: add the caveat from the old notes, that our workflow deals with a couple of very specific image-to-image cases, object replacement and sketch-to-image generation.
 - For Rob to review, may or may not add: the repair loop works. Separate from the 90%. Of the 16 rated runs whose scaffold our review agents rejected at least once, 11 ended with a scaffold a human rated good (69%), against 36 of the 92 they never rejected (39%). So when the AI gate fires, the fix usually lands; its weakness is noticing problems, not repairing them. Only 16 runs, so suggestive. The paper has the 92 / 56 sentence but not this, nor the two-by-two table (in `notes/paper/section-plan.md` under M9).
 - The failure class: with Candace (12/03, goes out with the next update email). Rob doesn't like it. Nothing about it is in the paper now. The proposal is one sentence in the limitations paragraph, after "…in order to establish first principles and common error modes.": "Three of the eleven problems produced no usable diagram with or without the pipeline, and all three ask for a scale drawing of a composite shape." Claude's sentence. If she says no, it moves to Future work.
-- Reviewer versus inspector: the paper uses both ("reviewers or inspectors", "reviewers and inspectors"). Pick one, or say what the difference is.
-- Org chart twice? Two paragraphs in the architecture section both say every agent knows the org chart, the overall job and its own role. Merge or cut one.
-- Perspective bias: do we want a paragraph about it, or just mention it in passing (as now, inside the Fluffy paragraph)? Or mention artistic model bias in general?
-- Add subsection headers. (12/01 meeting)
+- First paragraph under each new subsection header: eleven of the fourteen are still in an indented style (Normal or List Paragraph); LNCS sets the first paragraph after a heading flush left (style p1a). Left alone on 12/03 because the header step was headers only. For the final formatting pass.
+- Typo, in 3.2: "This allows them to see review the results of past work done".
 - Reword the Phase 6 paragraph, "Phase 6, Final Output and Reporting, …"; Claude wrote it (12/03).
 - "Support Context Understanding is the binding constraint": Fig. 8 now says "primary constraint". Match the text to it, or leave it.
 - Reword the sentences around equations (1) to (5); Claude wrote them.
@@ -178,6 +175,10 @@ Moved here by the do-or-drop pass (12/03):
 - ✔ Six phases (12/03): the abstract and the phase overview say 6, with Final Output and Reporting as the sixth, and a Phase 6 paragraph follows Phase 5. Confirmed against the n8n workflow and `config.js`.
 - ✔ Final image retries now reads 0.400, the same count as the 0.203 beside it and as Fig. 4: retries of the review, per run. It was 0.416, which counted extra image generations.
 - ✔ Citations in the paper (12/03), 35 references now. The 1-10-100 rule cites Boehm and Basili (2001) as [30]; the three mode-collapse references moved up to [31, 32, 33]. After "…required dozens of runs in order to produce a suitable image." comes Rob's sentence, "Generating hundreds of images and hoping to get lucky was the standard professional workflow for several years, not just ours [34, 35].", citing the Copyright Office decision on Théâtre D'opéra Spatial [34] and Oppenlaender (2022) [35]. Both sources were read on 12/03; what each says is in `notes/paper/citations/README.md`, "Checked 2026-12-03". They back "hundreds of attempts" and "generate many, then pick one"; "professional" and "for several years" are ours.
+- ✔ Subsection headers (12/03), 14 of them, numbered by Word: 3.1 Constraint-First Generation, 3.2 Multi-Agent Architecture, 3.3 Implementation, 3.4 Workflow Phases; 4.1 Cost Breakdown, 4.2 Scaffold versus Illustration, 4.3 Mode Collapse, 4.4 Near Misses, 4.5 Gemini versus GPT; 5.1 Prior Method, 5.2 Pipeline versus Single Call, 5.3 Scaffold Quality, 5.4 Cost per Usable Diagram, 5.5 Limitations. No text was moved. The paper is 19 pages now.
+- ✔ Reviewer versus inspector (12/03). Rob's definition is in 3.2: "Reviewers check work before we generate; inspectors check results after we generate." Phase 3 and the limitations paragraph now say inspection and inspectors for the agents that look at the rendered scaffold. Org chart twice: Rob reworded it.
+- ✔ The 90% (12/03): after "…at any usable rate above 56%." the paper says "We estimate about 90% with a human in the loop, well above that.", and the "[improve estimate…]" bracket is gone. Candace confirmed the 90% on 12/01.
+- ✔ Perspective bias (12/03): left as the passing mention in the Fluffy paragraph.
 - ✔ Do-or-drop pass on the optional work (12/03). The procedure and architecture section is done, with Phase 6 added.
 - ✔ Taken out of the paper (12/03): the GPT clause in the scaffold-versus-illustration sentence, the "[Remove green arrows…]" note, and the "[more analysis, discuss with Candace]" note (now under Future work).
 
