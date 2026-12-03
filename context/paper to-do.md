@@ -26,19 +26,20 @@ The full list of items, with detail, follows this schedule.
 - ✔ (done 12/03) Architecture cleanups: reviewer versus inspector, and the org chart said twice.
 - ✔ (decided 12/03: leave as is) Perspective bias: own paragraph, passing mention, or artistic model bias in general.
 - ✔ (done 12/03) Claude (was Rob's): put in the 1-10-100 citation and the professional-workflow sentence with its citations.
-- 🌗 Cost paragraph: ✔ the 90% is stated and the bracket deleted (12/03). Still open: review the repair-loop point; add or drop.
-- Rob, 30 min: review Claude's first batch of redone figures (the cost ones).
-- Claude: redo the cost figures to Tuesday's decisions: big, black and white compatible, error bars. Includes the `cost_1_10_100` and `cost_retries` changes.
-- Send Candace draft 2.
+- ✔ (done 12/03) Cost paragraph: the 90% is stated and the bracket deleted. The repair-loop point is dropped (now under Future work).
+- ✔ (done 12/03) Rob: review Claude's first batch of redone figures (the cost ones).
+- ✔ (done 12/03) Claude: redo the cost figures to Tuesday's decisions: big, black and white compatible. Includes the `cost_1_10_100` and `cost_retries` changes. Error bars were split off as a later item (see Figures).
+- ✔ Send Candace draft 2: folded into the one draft sent 12/03.
 
 ### Thu 12/03 (about 3 h): text, second half. All wording final tonight
 
 - Rob, 45 min: reword the sentences around equations (1) to (5). Apply the Table 1 decision (Claude makes the cut and renumbers).
 - Rob, 30 min: clear the Metrics brackets: which usable rate that sentence quotes, the 165 August runs, the disclaimers.
 - Rob, 45 min: write the paragraphs kept on Tuesday, and the Gemini-versus-GPT caveat sentence. Put in Candace's rubric definitions.
-- Rob, 30 min: review Claude's second batch of figures (the quality ones and Gemini versus GPT).
+- ✔ (done 12/03) Rob: review Claude's second batch of figures (the quality ones and Gemini versus GPT).
 - Rob, 30 min: gather the sunny O's images and pick the scaffold and final pair; hand both to Claude.
-- Claude: redo the quality figures, the Gemini-versus-GPT options, and the `quality_drift` fixes. Draft a first version of the five-phase diagram for Friday.
+- ✔ (done 12/03) Claude: redo the quality figures, the Gemini-versus-GPT graph, and the `quality_drift` fixes.
+- Claude: draft a first version of the six-phase diagram for Friday.
 - Send Candace draft 3: text complete.
 
 ### Fri 12/04 (about 3 h): figures complete. Nothing new starts after today
@@ -120,10 +121,7 @@ Bracketed notes still in the paper:
 Also:
 
 - Gemini versus GPT paragraph: add the caveat from the old notes, that our workflow deals with a couple of very specific image-to-image cases, object replacement and sketch-to-image generation.
-- For Rob to review, may or may not add: the repair loop works. Separate from the 90%. Of the 16 rated runs whose scaffold our review agents rejected at least once, 11 ended with a scaffold a human rated good (69%), against 36 of the 92 they never rejected (39%). So when the AI gate fires, the fix usually lands; its weakness is noticing problems, not repairing them. Only 16 runs, so suggestive. The paper has the 92 / 56 sentence but not this, nor the two-by-two table (in `notes/paper/section-plan.md` under M9).
 - The failure class: with Candace (12/03, goes out with the next update email). Rob doesn't like it. Nothing about it is in the paper now. The proposal is one sentence in the limitations paragraph, after "…in order to establish first principles and common error modes.": "Three of the eleven problems produced no usable diagram with or without the pipeline, and all three ask for a scale drawing of a composite shape." Claude's sentence. If she says no, it moves to Future work.
-- First paragraph under each new subsection header: eleven of the fourteen are still in an indented style (Normal or List Paragraph); LNCS sets the first paragraph after a heading flush left (style p1a). Left alone on 12/03 because the header step was headers only. For the final formatting pass.
-- Typo, in 3.2: "This allows them to see review the results of past work done".
 - Reword the Phase 6 paragraph, "Phase 6, Final Output and Reporting, …"; Claude wrote it (12/03).
 - "Support Context Understanding is the binding constraint": Fig. 8 now says "primary constraint". Match the text to it, or leave it.
 - Reword the sentences around equations (1) to (5); Claude wrote them.
@@ -150,6 +148,7 @@ Held back so the paper can be wrapped up; not part of this week.
 
 Moved here by the do-or-drop pass (12/03):
 
+- The repair loop works (dropped 12/03 as too thin for this paper). Of the 16 rated runs whose scaffold our inspectors rejected at least once, 11 ended with a scaffold a human rated good (69%), against 36 of the 92 they never rejected (39%). So when the AI gate fires, the fix usually lands; its weakness is noticing problems, not repairing them. Only 16 runs, so suggestive; worth a look again with more rated runs. The two-by-two table is in `notes/paper/section-plan.md` under M9.
 - Double-score about 30 of the rated images so we can report inter-rater reliability. Needs a second rater for about an hour. The paper keeps its sentence saying no image was scored by two raters. Going to Candace as a suggestion for future work.
 - Other post-run issues: a paragraph next to perspective bias and mode collapse for other oddities seen in runs. Nothing was ever written for it; Rob has seen far more runs than the notes record. (P8b in `notes/paper/section-plan.md`.)
 - Content-defined (customizable) products: maybe mention them or do something with them. From the old outline of the procedure section; never in the paper. The mode-collapse paragraph covers a lot of the same ground.
@@ -175,7 +174,7 @@ Moved here by the do-or-drop pass (12/03):
 - ✔ Six phases (12/03): the abstract and the phase overview say 6, with Final Output and Reporting as the sixth, and a Phase 6 paragraph follows Phase 5. Confirmed against the n8n workflow and `config.js`.
 - ✔ Final image retries now reads 0.400, the same count as the 0.203 beside it and as Fig. 4: retries of the review, per run. It was 0.416, which counted extra image generations.
 - ✔ Citations in the paper (12/03), 35 references now. The 1-10-100 rule cites Boehm and Basili (2001) as [30]; the three mode-collapse references moved up to [31, 32, 33]. After "…required dozens of runs in order to produce a suitable image." comes Rob's sentence, "Generating hundreds of images and hoping to get lucky was the standard professional workflow for several years, not just ours [34, 35].", citing the Copyright Office decision on Théâtre D'opéra Spatial [34] and Oppenlaender (2022) [35]. Both sources were read on 12/03; what each says is in `notes/paper/citations/README.md`, "Checked 2026-12-03". They back "hundreds of attempts" and "generate many, then pick one"; "professional" and "for several years" are ours.
-- ✔ Subsection headers (12/03), 14 of them, numbered by Word: 3.1 Constraint-First Generation, 3.2 Multi-Agent Architecture, 3.3 Implementation, 3.4 Workflow Phases; 4.1 Cost Breakdown, 4.2 Scaffold versus Illustration, 4.3 Mode Collapse, 4.4 Near Misses, 4.5 Gemini versus GPT; 5.1 Prior Method, 5.2 Pipeline versus Single Call, 5.3 Scaffold Quality, 5.4 Cost per Usable Diagram, 5.5 Limitations. No text was moved. The paper is 19 pages now.
+- ✔ Subsection headers (12/03), 14 of them, numbered by Word: 3.1 Constraint-First Generation, 3.2 Multi-Agent Architecture, 3.3 Implementation, 3.4 Workflow Phases; 4.1 Cost Breakdown, 4.2 Scaffold versus Illustration, 4.3 Mode Collapse, 4.4 Near Misses, 4.5 Gemini versus GPT; 5.1 Prior Method, 5.2 Pipeline versus Single Call, 5.3 Scaffold Quality, 5.4 Cost per Usable Diagram, 5.5 Limitations. No text was moved. The paper is 19 pages now. The first paragraph under each header is set flush left, as LNCS wants. Also fixed a typo in 3.2 ("to see review the results" is now "to review the results").
 - ✔ Reviewer versus inspector (12/03). Rob's definition is in 3.2: "Reviewers check work before we generate; inspectors check results after we generate." Phase 3 and the limitations paragraph now say inspection and inspectors for the agents that look at the rendered scaffold. Org chart twice: Rob reworded it.
 - ✔ The 90% (12/03): after "…at any usable rate above 56%." the paper says "We estimate about 90% with a human in the loop, well above that.", and the "[improve estimate…]" bracket is gone. Candace confirmed the 90% on 12/01.
 - ✔ Perspective bias (12/03): left as the passing mention in the Fluffy paragraph.
