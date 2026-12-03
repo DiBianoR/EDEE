@@ -1,6 +1,6 @@
 # Paper to-do
 
-Everything still open on the paper (the newest dated copy in `notes/paper/`, currently `Image Generation Tech Paper 2026-12-02.docx`).
+Everything still open on the paper (the newest dated copy in `notes/paper/`, currently `Image Generation Tech Paper 2026-12-03.docx`).
 Aim: finish all of it by Tuesday 2026-12-08.
 This is separate from the general to-do (`to-do list.txt`), which only points here.
 
@@ -15,17 +15,17 @@ The full list of items, with detail, follows this schedule.
 ### Tue 12/01 (half day, about 1.5 h): decisions that unblock the rest
 
 - ✔ (done 12/03) Rob, 45 min: figure decisions. Go figure by figure and mark keep, cut or change, using the per-figure notes below. Includes: cut "Table 1 as published"? One Gemini-versus-GPT graph or a rubric-adherence version? Is Fig. 2 enough for scaffold next to final?
-- Rob, 20 min: do-or-drop pass on the optional work. Rules versus rubrics (P12), the failure class (M10), other post-run issues (P8b), the four newest teacher tabs, the August runs, double-scoring 30 images, the four older items, and whether the procedure section needs anything more.
-  - Claude's suggestion: keep M10 (short and already quantified); drop P12, P8b and the four older items; double-score only if Candace can do it by Thursday.
-- Rob, 15 min: send Candace draft 1 with her asks: the two rubric definitions, any disclaimers, and whether she can double-score.
-- Claude: find citations for the 1-10-100 rule and for the generate-hundreds-and-pick workflow. Build one table sourcing every number in every graph, for Candace.
+- ✔ (done 12/03) Rob, 20 min: do-or-drop pass on the optional work. Outcome: rules versus rubrics, other post-run issues, double-scoring, the four older items and content-defined products moved to Future work; the four teacher tabs and the August runs go to Candace; the procedure section is done. The failure-class sentence goes to Candace too.
+- ✔ (sent 12/03) Rob, 15 min: send Candace draft 1 with her asks: the two rubric definitions, any disclaimers, and whether she can double-score.
+- ✔ (found 12/03) Claude: find citations for the 1-10-100 rule and for the generate-hundreds-and-pick workflow.
+- Claude: build one table sourcing every number in every graph, for Candace. Held until she answers on Fig. 11.
 
 ### Wed 12/02 (about 3 h): text, first half
 
 - Rob, 30 min: subsection headers throughout.
 - Rob, 30 min: architecture cleanups: reviewer versus inspector, and the org chart said twice.
 - Rob, 30 min: perspective bias: own paragraph, passing mention, or artistic model bias in general. Then write it.
-- Rob, 30 min: put in the 1-10-100 citation and the professional-workflow sentence with its citation.
+- ✔ (done 12/03) Claude (was Rob's): put in the 1-10-100 citation and the professional-workflow sentence with its citations.
 - Rob, 30 min: cost paragraph: state the 90% as Candace's estimate and delete the bracket. Review the repair-loop point; add or drop.
 - Rob, 30 min: review Claude's first batch of redone figures (the cost ones).
 - Claude: redo the cost figures to Tuesday's decisions: big, black and white compatible, error bars. Includes the `cost_1_10_100` and `cost_retries` changes.
@@ -68,7 +68,7 @@ Typo-level fixes only.
 
 Second-round pictures were drawn on 12/03 from Rob's figure-by-figure decisions. They sit next to the originals with `_v2` on the name; the originals are untouched. Code: `notes/paper/cost_breakdown/code/cost_graphs_v2.py` and `notes/paper/quality_breakdown/code/quality_graphs_v2.py`. All are drawn at the width of the text block with larger type, on white, and hatched or directly labelled so they survive a black and white print. They went into the paper on 12/03.
 
-- 🔜 Send Candace and Richard the questions in `context/next meeting items.md` with the daily update email, and fold the answers back in here.
+- Questions for Candace and Richard go out with each day's update email. The first batch went 12/03; what is still unanswered is under "Outstanding" in `context/next meeting items.md`. Fold answers back in here as they come.
 
 Where each figure stands:
 
@@ -113,17 +113,16 @@ Bracketed notes still in the paper:
 - "[Do we want to put quality_table1_bounds instead of table 1?]": 12/01 leaning is to cut that figure instead (see Figures).
 - "[vs control batch, 35.5% of all rated]": settle which usable rate that sentence quotes.
 - "[Candace: define the two rubric items…]": Candace to define Support Context Understanding and Support Context-Math Connection; the other four only need listing. The note now sits at the end of the system description, just before Performance Demonstration, which is the last spot before rubric scores are first used.
-- "[There are 165 more rated runs available for this paragraph]": use the August runs as a robustness check, or drop the note.
+- "[There are 165 more rated runs available for this paragraph]": with Candace (12/03, goes out with the next update email). If she wants it, the sentence Claude proposes, in place of the bracket: "The same pattern appears in our older August runs, at a smaller size: 40.3% of correct scaffolds yielded a usable illustration, against 18.1% of incorrect ones (150 runs)." If she doesn't, just delete the bracket.
+  - The numbers: August, 27 of 67 good scaffolds usable (40.3%) against 15 of 83 bad ones (18.1%), 150 fully rated runs of the 165. September, 34 of 46 (73.9%) against 4 of 61 (6.6%), 107 runs. August ran an earlier pipeline with different agent instructions, so we aren't sure the two are comparable.
 - "[improve estimate or replace with actual numbers]": Candace confirmed on 12/01 that 90% usable with a human in the loop is a good estimate, and we are going with it. The paper's text never states the 90%; it appears only inside the `cost_hitl` picture. Add a sentence saying so, then remove the note.
 - "[any other disclaimers we want here?]"
 
 Also:
 
 - Gemini versus GPT paragraph: add the caveat from the old notes, that our workflow deals with a couple of very specific image-to-image cases, object replacement and sketch-to-image generation.
-- Procedure and architecture: anything left to add? The old outline had "new features, update the procedure section" and "customizable / content-defined products"; neither is in the paper. Drop this if that section is done.
 - For Rob to review, may or may not add: the repair loop works. Separate from the 90%. Of the 16 rated runs whose scaffold our review agents rejected at least once, 11 ended with a scaffold a human rated good (69%), against 36 of the 92 they never rejected (39%). So when the AI gate fires, the fix usually lands; its weakness is noticing problems, not repairing them. Only 16 runs, so suggestive. The paper has the 92 / 56 sentence but not this, nor the two-by-two table (in `notes/paper/section-plan.md` under M9).
-- Put in a citation for the 1-10-100 rule; the paragraph has none. Options found 12/03, in `notes/paper/citations/README.md` section 4: the name comes from a quality-management book (Labovitz, Chang and Rosansky, 1993), the software version from Boehm and Basili (2001). Suggest citing both. "An old adage of software design" is then slightly off.
-- Say that generating hundreds of images and hoping to get lucky was the normal professional workflow for a year or two, not just ours. The paper only says our own workflow "required dozens of runs". Needs a sentence and probably a citation. Options found 12/03, in `notes/paper/citations/README.md` section 5. Nothing found says it was the norm in so many words; the best single source is the Copyright Office decision on Théâtre D'opéra Spatial, where the artist reported at least 624 prompts for one image.
+- The failure class: with Candace (12/03, goes out with the next update email). Rob doesn't like it. Nothing about it is in the paper now. The proposal is one sentence in the limitations paragraph, after "…in order to establish first principles and common error modes.": "Three of the eleven problems produced no usable diagram with or without the pipeline, and all three ask for a scale drawing of a composite shape." Claude's sentence. If she says no, it moves to Future work.
 - Reviewer versus inspector: the paper uses both ("reviewers or inspectors", "reviewers and inspectors"). Pick one, or say what the difference is.
 - Org chart twice? Two paragraphs in the architecture section both say every agent knows the org chart, the overall job and its own role. Merge or cut one.
 - Perspective bias: do we want a paragraph about it, or just mention it in passing (as now, inside the Fluffy paragraph)? Or mention artistic model bias in general?
@@ -131,19 +130,11 @@ Also:
 - Reword the Phase 6 paragraph, "Phase 6, Final Output and Reporting, …"; Claude wrote it (12/03).
 - "Support Context Understanding is the binding constraint": Fig. 8 now says "primary constraint". Match the text to it, or leave it.
 - Reword the sentences around equations (1) to (5); Claude wrote them.
-- Paragraphs planned but not written: rules versus rubrics (P12), the failure class (M10), other post-run issues (P8b). Written only in part: M1, M4, M6, M9. Details and status lines are in `notes/paper/section-plan.md`.
+- Paragraphs written only in part: M1, M4, M6, M9. Details and status lines are in `notes/paper/section-plan.md`. (Of the three never written, P12 and P8b are in Future work, and M10 is the failure-class item above.)
 
 ## Data and decisions
 
-- Double-score about 30 of the rated images so we can report inter-rater reliability.
-- Decide whether the four newest teacher tabs go into the analyses.
-
-## Older items, not started
-
-- Feature matching against competing systems, where possible.
-- Environmental cost.
-- Timing breakdown.
-- Describe the architecture and its behavior more mathematically.
+- The four newest teacher tabs (Dylan, Kristina, Amy & Lisa, Elise): with Candace (12/03, goes out with the next update email). They have cost logs but aren't in the cost numbers, which use 365 runs from six tabs. Adding them raises the number of runs the paper reports, and means redoing every cost number and cost figure.
 
 ## Future work on the paper (after 12/08)
 
@@ -160,6 +151,19 @@ Held back so the paper can be wrapped up; not part of this week.
   - What is missing: what the image model actually changes in those runs (perspective, proportions, labels, counts), why those two problems, and why the final image review lets them through. Start by looking at the 17 pairs side by side.
 - Upgrade the human-agent collaboration numbers in Fig. 13 from an estimate to a measurement. Candace confirmed on 12/01 that 90% usable is reasonable. To measure: the usable rate with a person in the loop, how many retries a rejection really takes (2 is assumed), and the cost per run.
 
+Moved here by the do-or-drop pass (12/03):
+
+- Double-score about 30 of the rated images so we can report inter-rater reliability. Needs a second rater for about an hour. The paper keeps its sentence saying no image was scored by two raters. Going to Candace as a suggestion for future work.
+- Other post-run issues: a paragraph next to perspective bias and mode collapse for other oddities seen in runs. Nothing was ever written for it; Rob has seen far more runs than the notes record. (P8b in `notes/paper/section-plan.md`.)
+- Content-defined (customizable) products: maybe mention them or do something with them. From the old outline of the procedure section; never in the paper. The mode-collapse paragraph covers a lot of the same ground.
+- Next time we publish, if there is another version: go through the work that is new since this paper and see whether any of it is publishable. Checked for this paper on 12/03 against the FINISHED section of `to-do list.txt`: what is there (going back to rejected versions, small scaffold fixes, the review gate, the cost counter) is already covered by the human-in-the-loop description and the cost figures.
+- Rules versus rubrics, done properly. Switching from the rule list to rubrics raised cost per run by 9%, but we never computed whether quality rose, so as it stands it isn't a helpful result, and Rob isn't convinced the rubrics went in well enough for a fair comparison. A real test would put the rubrics in carefully and compare usable rates on the same problems. The unused figure is `cost_rubrics_vs_rules` (P12 in `notes/paper/section-plan.md`).
+- The four older items, none started:
+  - Feature matching against competing systems, where possible.
+  - Environmental cost.
+  - Timing breakdown.
+  - Describe the architecture and its behavior more mathematically.
+
 ## Done
 
 - ✔ Mention the old system needing many attempts. Already in the paper, twice: "our workflow required dozens of runs in order to produce a suitable image" and "a marked improvement over the older method of batching". It says dozens, not hundreds.
@@ -173,6 +177,8 @@ Held back so the paper can be wrapped up; not part of this week.
 - ✔ The nine `_v2` pictures are in the paper, at full text width (12/03).
 - ✔ Six phases (12/03): the abstract and the phase overview say 6, with Final Output and Reporting as the sixth, and a Phase 6 paragraph follows Phase 5. Confirmed against the n8n workflow and `config.js`.
 - ✔ Final image retries now reads 0.400, the same count as the 0.203 beside it and as Fig. 4: retries of the review, per run. It was 0.416, which counted extra image generations.
+- ✔ Citations in the paper (12/03), 35 references now. The 1-10-100 rule cites Boehm and Basili (2001) as [30]; the three mode-collapse references moved up to [31, 32, 33]. After "…required dozens of runs in order to produce a suitable image." comes Rob's sentence, "Generating hundreds of images and hoping to get lucky was the standard professional workflow for several years, not just ours [34, 35].", citing the Copyright Office decision on Théâtre D'opéra Spatial [34] and Oppenlaender (2022) [35]. Both sources were read on 12/03; what each says is in `notes/paper/citations/README.md`, "Checked 2026-12-03". They back "hundreds of attempts" and "generate many, then pick one"; "professional" and "for several years" are ours.
+- ✔ Do-or-drop pass on the optional work (12/03). The procedure and architecture section is done, with Phase 6 added.
 - ✔ Taken out of the paper (12/03): the GPT clause in the scaffold-versus-illustration sentence, the "[Remove green arrows…]" note, and the "[more analysis, discuss with Candace]" note (now under Future work).
 
 ## Notes

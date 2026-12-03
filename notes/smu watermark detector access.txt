@@ -1,0 +1,29 @@
+**SMU would apply through Anthropic’s official Claude Watermark Detector Access Request Form.** Educational organizations are one of the categories Anthropic has listed as eligible, so a U.S. university has a reasonable basis to request access.
+
+### Practical steps for SMU
+
+1. **Create or use a Claude Platform account**  
+   Someone at SMU needs a free account at [platform.claude.com](https://platform.claude.com). The account must have the **Admin** role in the organization’s Console.
+
+2. **Get the Organization ID**  
+   After signing in, go to **platform.claude.com/settings/organization** and copy the Organization ID. The form requires this.
+
+3. **Fill out the form**  
+   The form is linked from Anthropic’s help center (and also available as a short link: [forms.gle/9tGA33hPJJwtHsMk9](https://forms.gle/9tGA33hPJJwtHsMk9)).  
+   Required information includes:
+   - Name of the person submitting
+   - Email tied to the Admin Claude Platform account
+   - Claude Console Organization ID
+   - Country/region (United States)
+   - Organization name and description (Southern Methodist University)
+   - Intended use of the detector
+
+4. **Describe the use case clearly**  
+   Since this is a private preview and approval is selective, the “How do you intend to use the detector?” answer matters. Framing it around academic research, integrity research, or a formal university project is stronger than a generic request.
+
+### Important notes
+- Submitting the form registers interest; it does not guarantee immediate or eventual access.
+- Access is still limited, and Anthropic has said they plan to expand it over time.
+- The person submitting should be affiliated with SMU (faculty, staff, or an official university account) rather than an external collaborator.
+
+That’s the official path. There is no public API key or self-serve option outside this process.
