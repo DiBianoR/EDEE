@@ -66,9 +66,8 @@ Typo-level fixes only.
 
 ## Figures
 
-Second-round pictures were drawn on 12/03 from Rob's figure-by-figure decisions. They sit next to the originals with `_v2` on the name; the originals are untouched. Code: `notes/paper/cost_breakdown/code/cost_graphs_v2.py` and `notes/paper/quality_breakdown/code/quality_graphs_v2.py`. All are drawn at the width of the text block with larger type, on white, and hatched or directly labelled so they survive a black and white print.
+Second-round pictures were drawn on 12/03 from Rob's figure-by-figure decisions. They sit next to the originals with `_v2` on the name; the originals are untouched. Code: `notes/paper/cost_breakdown/code/cost_graphs_v2.py` and `notes/paper/quality_breakdown/code/quality_graphs_v2.py`. All are drawn at the width of the text block with larger type, on white, and hatched or directly labelled so they survive a black and white print. They went into the paper on 12/03.
 
-- 🔜 Put the v2 pictures into the paper. Scripted and tested on a copy; waiting only on the paper being closed in Word. The same step takes out the "[more analysis, discuss with Candace]" note.
 - 🔜 Send Candace and Richard the questions in `context/next meeting items.md` with the daily update email, and fold the answers back in here.
 
 Where each figure stands:
@@ -76,12 +75,12 @@ Where each figure stands:
 - Fig. 1, workflow diagram: later. See the five-phase item below.
 - Fig. 2, `cost_categories_pie`: keep as is. The $0.50 is right: $0.503 is the mean over all 365 Gemini pipeline runs.
 - Fig. 3, `cost_1_10_100_v2`: one bar for all Gemini pipeline runs, with the six phases as bands behind it and the 1-3 and 4-6 halves bracketed on top. The text's 1-3 and 4-6 split is left alone.
-- Fig. 4, `cost_retries_v2`: mean cost of one retry only, with the average retries per run written inside each bar.
+- Fig. 4, `cost_retries_v2`: mean cost of one retry only, with the average retries per run written inside each bar ("0.40 retries per run").
 - Fig. 5, `quality_drift_v2`: Gemini only, legend moved off the plot.
-  - Waiting on Candace for artistic style ratings of the scaffolds. A scaffold that was never rated is not a zero, so the lower dot and the green arrow on Artistic style are left off and the spot says "scaffold not rated". If her ratings arrive, set `SCAFFOLD_ARTISTIC_STYLE_RATED = True` in `quality_graphs_v2.py` and redraw. If they never arrive, it stays as drawn.
+  - Waiting on Candace for artistic style ratings of the scaffolds. A scaffold that was never rated is not a zero, so the lower dot and the green arrow on Artistic style are left off and the spot says "scaffold not rated". To put them back: once her ratings are in the sheet, refresh the snapshot, set `SCAFFOLD_ARTISTIC_STYLE_RATED = True` at the top of `quality_graphs_v2.py`, redraw, and swap the picture. If they never arrive, it stays as drawn. The "[Remove green arrows…]" note is out of the paper (12/03).
 - Fig. 6, Fluffy example: Candace to say whether she wants it redone.
 - Fig. 7, `sun_cereal`: not a generated graph. The continuum of sunny O's is its own item below.
-- Fig. 8, `quality_near_miss_v2`: content okayed 12/03 and unchanged; only the type is larger and the two panels no longer run into each other. Going to Candace and Richard.
+- Fig. 8, `quality_near_miss_v2`: content okayed 12/03; the type is larger, the two panels no longer run into each other, and the right panel is titled "The primary constraint". Going to Candace and Richard.
 - Fig. 9, `quality_leverage_v2`: retitled "Usable rate if one rubric item always passed", legend moved below the plot. Rob to settle the title.
 - Fig. 10, `cost_gemini_vs_gpt_v2`: the rubrics panel is gone; one panel, the 09-09 Gemini and 09-10 GPT batches.
 - Fig. 11, `quality_table1_bounds_v2`: the left graph only, plus two groups of bars, "Average of the five" (Table 1's Total row) and "All five (at most)". Table 1 never measured how many images passed all five, so that last group is the ceiling its item rates allow, drawn as dashed outlines. Candace to say whether the graph is redundant with Table 1, which of the two to keep, and which of the two last groups she wants.
@@ -93,7 +92,7 @@ Still to do:
 - Make everything black and white compatible. The v2 figures are; Fig. 2 (the pie) is not yet.
 - Add error bars. A separate, later item; what is possible and worth it for each graph is in the notes at the bottom.
 - Source all numbers for graphs. (Candace is going to look at this too.) Values and method per figure are in `notes/paper/cost_breakdown/README.md` and `notes/paper/quality_breakdown/README.md`; every v2 figure also has its plotted numbers in `data/figure_values/<figure>_v2.csv`.
-- Redo the five-phase diagram (Fig. 1); it's tiny. Candace saw an automatically generated tool with a good diagram of its own flow: match its aesthetics. Make it readable, then touch it up.
+- Redo the phase diagram (Fig. 1); it's tiny. It has to show six phases now, to match the text. Candace saw an automatically generated tool with a good diagram of its own flow: match its aesthetics. Make it readable, then touch it up.
   - Reference (Candace, 12/01 meeting): PaperBanana, the tool that drew its own diagram. Look at the flow diagram in the old PaperBanana paper.
 - Write real captions for the 11 new figures. Each has a numbered caption line that is still a placeholder showing the image name, like "Fig. 3. [cost_1_10_100]". When a figure is final, also take the image name out of its in-text reference, "[Fig. 3: cost_1_10_100]".
 
@@ -111,8 +110,6 @@ From the 12/01 meeting:
 
 Bracketed notes still in the paper:
 
-- "[more analysis, discuss with Candace]": held for later (12/03); the what and where are under Future work below. The note comes out of the paper with the picture swap.
-- "[Remove green arrows from diagram, recolor those dots green?]", after the scaffold-versus-illustration sentence. In `quality_drift_v2` the Artistic style arrow is gone; the one green arrow left is Simplicity's measured gain of 4 points. Delete the note if that settles it.
 - "[Do we want to put quality_table1_bounds instead of table 1?]": 12/01 leaning is to cut that figure instead (see Figures).
 - "[vs control batch, 35.5% of all rated]": settle which usable rate that sentence quotes.
 - "[Candace: define the two rubric items…]": Candace to define Support Context Understanding and Support Context-Math Connection; the other four only need listing. The note now sits at the end of the system description, just before Performance Demonstration, which is the last spot before rubric scores are first used.
@@ -131,10 +128,8 @@ Also:
 - Org chart twice? Two paragraphs in the architecture section both say every agent knows the org chart, the overall job and its own role. Merge or cut one.
 - Perspective bias: do we want a paragraph about it, or just mention it in passing (as now, inside the Fluffy paragraph)? Or mention artistic model bias in general?
 - Add subsection headers. (12/01 meeting)
-- Places where the text and the v2 figures now differ (found 12/03):
-  - "average final image retries is 0.416": Fig. 4 shows 0.40. Both are real counts: 0.416 is extra image generations per run, 0.400 is retries of the final image review. Pick one and use it in both places.
-  - "The workflow is divided into 5 phases": the cost figures and the cost paragraph ("Phases 4-6") count six, the sixth being the final report. Say six, or say that the report step is counted as its own phase in the cost numbers.
-  - The scaffold-versus-illustration sentence still quotes GPT (98.2% to 76.4%) next to Fig. 5, which now shows Gemini only. Fine as text; drop the clause if GPT should not appear there.
+- Reword the Phase 6 paragraph, "Phase 6, Final Output and Reporting, …"; Claude wrote it (12/03).
+- "Support Context Understanding is the binding constraint": Fig. 8 now says "primary constraint". Match the text to it, or leave it.
 - Reword the sentences around equations (1) to (5); Claude wrote them.
 - Paragraphs planned but not written: rules versus rubrics (P12), the failure class (M10), other post-run issues (P8b). Written only in part: M1, M4, M6, M9. Details and status lines are in `notes/paper/section-plan.md`.
 
@@ -170,6 +165,10 @@ Held back so the paper can be wrapped up; not part of this week.
 - ✔ Human-in-the-loop success rate: Candace confirmed 90% is a good estimate (12/01).
 - ✔ Figure numbers (12/02): all 13 figures are numbered by Word caption fields, and every in-text mention is a linked cross-reference. After adding, removing or moving a figure, press Ctrl+A then F9 to renumber.
 - ✔ Figure decisions, figure by figure (12/03), and the second-round `_v2` pictures drawn from them.
+- ✔ The nine `_v2` pictures are in the paper, at full text width (12/03).
+- ✔ Six phases (12/03): the abstract and the phase overview say 6, with Final Output and Reporting as the sixth, and a Phase 6 paragraph follows Phase 5. Confirmed against the n8n workflow and `config.js`.
+- ✔ Final image retries now reads 0.400, the same count as the 0.203 beside it and as Fig. 4: retries of the review, per run. It was 0.416, which counted extra image generations.
+- ✔ Taken out of the paper (12/03): the GPT clause in the scaffold-versus-illustration sentence, the "[Remove green arrows…]" note, and the "[more analysis, discuss with Candace]" note (now under Future work).
 
 ## Notes
 
