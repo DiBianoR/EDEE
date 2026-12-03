@@ -4,14 +4,25 @@ Weekly meeting: Tuesdays. My agenda for the meeting: anything to ask about, ment
 This is separate from the to-do list (`to-do list.txt`), though an item can be in both.
 Add things as they come up; clear or move them after the meeting.
 
+Cleared after the 2026-12-01 meeting; next meeting 2026-12-08.
+
 ## To ask
 
-- **Light or dark theme by default?** The frontend already has Streamlit's built-in light/dark switch (top-right ⋮ menu → Settings). Should we set one as the default, or leave it following the viewer's system setting?
-- **How long should finished jobs be kept?** Since the image-versions change, the bucket is the only record of a job once its Firestore doc expires, and the bucket's lifecycle rule deletes everything after 360 days. Is a year enough, or should old jobs live longer?
+### Paper figures: run by Candace and Richard
 
-- **Should we change the photorealism policy?** Candace says a lot of people want realistic images. Right now the prompts reject photorealism in hard-coded text, whatever style is chosen: the art director's directive "No photorealism, draw on a clean white background." (`plan_finishing` in `config.js`), and the shared rubric's "Stick to artistic/illustration style rather than realism" line in the old core directives. A typed-in custom style such as "realistic, photographic" is currently converted into a "detailed realistic illustration" for that reason. Oddly, the rubric every agent sees ("Artistic Style") rewards a "modern, natural, and realistic" look and penalises stylized ones, so the prompts already pull in two directions. If we allow it: a "realistic" preset, and the custom-style converter stops downgrading it.
+These go out with the daily update email; they don't wait for Tuesday. Cross each off when it's answered. Figure numbers are the ones in the newest paper copy.
+
+- Candace: Fig. 6, the Fluffy scaffold and final image from an early run. Does she want it redone?
+- Candace and Richard: Fig. 8 (`quality_near_miss`), runs by number of rubric items failed, and which item the near-misses failed. Okay as it is?
+- Candace: Fig. 11 (`quality_table1_bounds_v2`), Table 1 drawn as bars.
+  - Is the graph redundant with Table 1? Should we keep just one of them, and which?
+  - Which of the two last groups of bars does she want: "Average of the five" (Table 1's Total row), "All five (at most)" (the most images that could have passed all five; Table 1 has no measured number for that), both, or neither?
+- Candace and Richard: the title of Fig. 12 (`quality_three_way_v2`). Options:
+  - "Usable illustrations by scaffold quality" (on the picture now)
+  - "A good scaffold is what makes the illustration usable"
+  - "Usable rate with no scaffold, a bad scaffold and a good scaffold"
+  - "A scaffold only helps if it is correct" (the old one)
+- Candace: the whiskers on the Fig. 12 bars are 95% confidence intervals. Is that the way she wants them shown?
+- Candace: still waiting on artistic style ratings for the scaffolds (Fig. 5). Without them the scaffold dot for Artistic style stays off the graph.
 
 ## To mention or show
-
-- **Every image version is kept** (Candace 11/17: use versions the AI rejected). In a finished job, the carousel's "Show all versions" toggle lists every scaffold and illustration, each marked with what the reviewers decided, and each can be downloaded. Choosing a non-final version as the starting point for a resume isn't built yet.
-- Bigger, clearer fonts throughout the frontend (Candace 11/17), plus the before/after comparison images in `notes/`.

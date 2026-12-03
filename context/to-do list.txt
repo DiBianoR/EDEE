@@ -2,13 +2,29 @@
 
 SHORT-TERM
 
+🔜 [12/01] Student workshop for young people: plan it, finished by mid-December. Brainstorm notes are in context/student workshop.md.
+
+[12/01] Feature requests: Candace is putting her latest ones in an Excel document. Work out how Claude gets access to it so they can go into this list. The standing aim is four or five feature requests implemented per week; paused the week of 12/01 for the paper, so not a priority until after 12/08.
+
 [Candace 11/17 - Testing] Test everything built from Candace's 11/17 requests (scaffolding diagram edits, art-style chooser & open-ended style, reuse rejected versions, bigger clearer fonts, plus Firestore expiry).
 
-[Candace 11/24] Settings for desired size/resolution/font size (related: Matplotlib 4:3/square size toggle; ✔ bigger, clearer fonts and ✔ large text size 12 pt+ (done 2026-11-20))
+[Candace 11/24] Settings for desired size/resolution/font size (related: Matplotlib 4:3/square size toggle; ✔ bigger, clearer fonts and ✔ large text size 12 pt+ (done 2026-11-20)) (12/01 meeting: allow entry of height/width?)
 
-[Candace 11/24] Text in images bigger by default (related: ✔ bigger, clearer fonts (done 2026-11-20); ✔ large text size 12 pt+)
+[Candace 11/24] Text in images bigger by default (related: ✔ bigger, clearer fonts (done 2026-11-20); ✔ large text size 12 pt+) (12/01 meeting, raised again: bigger, clearer fonts throughout in the generated images)
+
+[Meeting 12/01] General image style settings that get put in unless the user overrides them
+
+[Meeting 12/01] Make light the frontend's default theme (today it follows the viewer's system setting; Streamlit's light/dark switch stays available)
+
+[Meeting 12/01] Maybe: a calendar notification before finished jobs are deleted (keeping them a year is fine; the bucket's lifecycle rule deletes after 360 days)
 
 [Candace 11/24] Capability to make photo-Realistic images
+  12/01 meeting: decided yes, change the photorealism policy. What blocks it today, whatever style is chosen:
+  - the art director's directive "No photorealism, draw on a clean white background." (plan_finishing in config.js)
+  - the "Stick to artistic/illustration style rather than realism" line in the old core directives
+  - the custom-style converter, which turns a typed-in "realistic, photographic" into a "detailed realistic illustration"
+  The "Artistic Style" rubric every agent sees already rewards a "modern, natural, and realistic" look, so the prompts pull two ways.
+  To do: add a "realistic" preset, and stop the custom-style converter downgrading it.
 
 [Candace 11/24] Specific peoples names - make it so it can draw specific people without saying it violates its terms
 
@@ -140,7 +156,7 @@ MID-TERM
 - Refresh the n8n node notes that still say renders go to latest.png (Prepare for Vision, image_editor -
   edit_final, the gate announce nodes): build_node_notes.py, then n8n_notes.py apply with the next publish.
 
-🔜- paper draft
+🔜- paper draft: the paper's own list is in context/paper to-do.md (aim: finished by 2026-12-08)
 
 🔜- look into multi-agent systems -> skills
 
@@ -256,7 +272,7 @@ FINISHED
   conda env). Then the TTL policy on job_states.ttl_expiry (database dee-data) is switched on in the console.
   Known gap: an unwatched crash is lost if no job runs anywhere in the ~6.75 days before its doc expires.
   The bucket is now the only record of a job, and its lifecycle rule deletes after 360 days
-  (in next meeting items.md).
+  (12/01 meeting: a year is fine).
 
 ✔ [Candace 11/17] Be able to go back and use versions that have been rejected by the AI, if you really want to. (done 2026-11-21; basic tests by Claude, Robert's full testing pending)
   2026-11-21: every image version is now kept (state manager, images/NNN-<source>.png + images.json) and the
