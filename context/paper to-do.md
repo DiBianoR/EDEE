@@ -37,7 +37,7 @@ The full list of items, with detail, follows this schedule.
 - Rob, 30 min: clear the Metrics brackets: which usable rate that sentence quotes, the 165 August runs, the disclaimers.
 - Rob, 45 min: write the paragraphs kept on Tuesday, and the Gemini-versus-GPT caveat sentence. Put in Candace's rubric definitions.
 - ✔ (done 12/03) Rob: review Claude's second batch of figures (the quality ones and Gemini versus GPT).
-- Rob, 30 min: gather the sunny O's images and pick the scaffold and final pair; hand both to Claude.
+- ✔ (12/08) Sunny O's: images gathered from the job archive, Rob picked five, and the row is in the paper as Fig. 7. Still open from this line: pick the scaffold and final pair for a side-by-side figure, if we still want one.
 - ✔ (done 12/03) Claude: redo the quality figures, the Gemini-versus-GPT graph, and the `quality_drift` fixes.
 - ✔ (done 12/08) Claude: draft a first version of the six-phase diagram.
 - Send Candace draft 3: text complete.
@@ -82,7 +82,7 @@ Where each figure stands:
 - Fig. 5, `quality_drift_v2`: Gemini only, legend moved off the plot. In v3 the scaffold and illustration dots sit side by side so their whiskers don't cover each other.
   - Waiting on Candace for artistic style ratings of the scaffolds. On 12/07 she said they would be in later that day; not in the sheet as of 12/08. A scaffold that was never rated is not a zero, so the lower dot and the green arrow on Artistic style are left off and the spot says "scaffold not rated". To put them back: once her ratings are in the sheet, refresh the snapshot, set `SCAFFOLD_ARTISTIC_STYLE_RATED = True` at the top of `quality_graphs_v2.py`, redraw, and swap the picture. If they never arrive, it stays as drawn. The "[Remove green arrows…]" note is out of the paper (12/03).
 - Fig. 6, Fluffy example: stays as it is (Candace, 12/07).
-- Fig. 7, `sun_cereal`: not a generated graph. The continuum of sunny O's is its own item below.
+- Fig. 7, `sunny_cereal/sunny_row.png`: one row of six sun or morning themed cereal boxes, each smaller than the last and fading at the end, then an ellipsis. The first five are Rob's picks. All six were rendered by the GPT image model; Rob decided on 12/08 that needs no note, since the planning agents choose the theme before any image model runs. Captioned "The continuum of sunny O's: …" at Rob's suggestion (12/08).
 - Fig. 8, `quality_near_miss_v2`: content okayed 12/03; the type is larger, the two panels no longer run into each other, and the right panel is titled "The primary constraint". Candace okayed it 12/07. The v3 adds a whisker to each count, so it is no longer exactly the picture she okayed.
 - Fig. 9, `quality_leverage_v2`: retitled "Usable rate if one rubric item always passed", legend moved below the plot. Title settled (Rob, 12/08).
 - Fig. 10, `cost_gemini_vs_gpt_v2`: the rubrics panel is gone; one panel, the 09-09 Gemini and 09-10 GPT batches.
@@ -100,7 +100,6 @@ Still to do:
 From the 12/01 meeting:
 
 - Show the scaffolding next to the final image at least once in the paper. Fig. 2 (Fluffy) already has both, stacked, from an early run; decide whether that counts or redo it side by side with a current example.
-- Show the continuum of infinite sunny O's: a row or grid of the near-identical cereal boxes, in place of the single `sun_cereal.jpg`.
 - Gemini versus GPT (12/03: one cost graph kept, the rubrics panel dropped; the rest of this is still open): keep one graph with the paragraph, since it's a topic of primary interest, but explore other options that show rubric adherence for each model. Could show them side by side; showing the relative difference is probably more instructive. (The `2026-09-10 GPT` tab is rated: 55 scaffolds and 55 illustrations.)
 - When presenting an image, mark it as Gemini or GPT (small label).
 
@@ -182,6 +181,7 @@ Moved here by the do-or-drop pass (12/03):
 - ✔ The usable rate in 5.2 stays 32.7%, the batch matched to the single-call control, and the "[vs control batch, 35.5% of all rated]" bracket is gone (12/08). 5.4 gives the 35.5% for all rated runs.
 - ✔ "binding constraint" in 4.4 now reads "primary constraint", matching Fig. 8 (12/08). It was the only place.
 - ✔ Fig. 1 redone (12/08): the six-phase diagram replaces the n8n screenshot, at 4.8 by 4.3 in. Built from `main_workflow_nodes/STRUCTURE.md`, `config.js` and the paper's phase paragraphs. Simplified on purpose: an agent doing two jobs is drawn as two blocks; in phase 3 the reviewers and inspectors carry a dark "Manager" top; the scaffold's user review is drawn between phases 3 and 4. Caption now ends "…workflow, in six phases" in place of "…workflow in n8n".
+- ✔ Fig. 7 is the continuum of sunny cereal boxes (12/08), in place of the single box. Source: the job archive bucket, 86 cereal-box runs, 35 with a final image, 17 of them sun or morning themed (16 of the 24 pipeline runs since 8 September). Details in `notes/paper/sunny_cereal/README.md`. One shrinking row, 4.8 by 1.1 in; the paper stays at 19 pages.
 - ✔ Do-or-drop pass on the optional work (12/03). The procedure and architecture section is done, with Phase 6 added.
 - ✔ Taken out of the paper (12/03): the GPT clause in the scaffold-versus-illustration sentence, the "[Remove green arrows…]" note, and the "[more analysis, discuss with Candace]" note (now under Future work).
 
