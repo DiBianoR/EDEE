@@ -25,7 +25,6 @@ These go out with the daily update email; they don't wait for Tuesday. Figure nu
 - Candace: should each generated image be marked as Gemini or GPT? Fig. 7's six cereal boxes were all rendered by the GPT image model and the caption doesn't say so. Rob doesn't think it matters: the planning agents pick the theme before any image model runs.
 - Candace: the Introduction had a placeholder, "(authors, date)", after "these visuals often lack the technical accuracy needed for domains like mathematics and science". It now cites the blinded paper with the technical details of the earlier image trials (reference [9], which was [16]). Is that the paper she meant?
 - Candace: a reference for Coteach was added, the web page at coteach.ai. Does she have a better one, such as a paper?
-- Candace: the abstract says "mathematics tasks in grades K-14". Richard asks whether it should be K-12. Which is right?
 - Candace: for the textbook illustrations she rated (her 12/08 email), how many illustrations were there, and how many passed all six items? We need both to draw them next to EDEE.
 - Candace: please double-check the tab 2026-09-23 Gemini+Rubrics the same way as the other three, so the rubric results can go back to the full 107 runs. The draft note is in `paper to-do.md` under meeting item 13. Send today or tomorrow.
 

@@ -14,11 +14,10 @@ Still to do, biggest first: 4 and 13 (new ratings, 2026-09-09 only), 2 (equation
 
 Figure numbers changed on 12/08: Fig. 10 was removed, so the old Figs. 11, 12 and 13 are now Figs. 10, 11 and 12. The Excel sourcing table and `notes/paper/figures-in-paper.md` still use the old numbers until they are refreshed.
 
-1. Process Richard's changes. They are 17 comments, lettered [a] to [q], on his Google Docs copy of the 12-02 paper (https://docs.google.com/document/d/1Zg7EGsBkBZqGu4pRxJwiGmTHnEG45ZRJ/edit); he changed no text. Where each one stands:
-   - Resolved before 12/08 (9): [b] the "(authors, date)" citation, [d] Fig. 1 readable, [g] figure labels, [h] and [i] subsection titles (Rob, 12/08: 4.4 stays "Near Misses"; a section on the rubrics themselves is Candace's, with her definitions), [k] paragraph alignment in 5.1, [l] the old Table 1 bracket, [n] the Pr() equation (removed), [o] the 32.7% bracket.
-   - Settled on 12/08 (5): [a] K-14 or K-12 in the abstract: asked Candace. [c] done in 08c: "using Nano Banana Pro or another current image generation model". [e] a sample of each phase's input and output: future work. [j] Fig. 10 removed. [q] the disclaimers bracket: deleted from 08c; nobody has another limitation to add, so it is under Future work as a possible item.
-   - Moved into item 2, the equations (2): [m] "what does s stand for?" and [p] "What is def?".
-   - Waiting on Candace (1): [f] the rubric definitions. With that, Richard's list is closed.
+1. Process Richard's changes. NOT finished. His Google Docs copy of the 12-02 paper (https://docs.google.com/document/d/1Zg7EGsBkBZqGu4pRxJwiGmTHnEG45ZRJ/edit) has 88 items: 17 comments and 71 suggested edits. Claude first read it through a simplified view that hides suggested edits, wrongly reported "he changed no text", and processed only the 17 comments on 12/08. All 88 are listed, in document order, in `notes/paper/richard-suggestions-2026-12-08.md`.
+   - The 17 comments (16 Richard's, one Candace's): all dealt with, except the rubric-definitions bracket (Candace) and the two equation comments (item 2).
+   - The 71 suggested edits: 7 are already in the paper; 64 are open and have to be gone through with Rob, point by point, by question card. Two of them are blanket rules: no contractions, and one kind of quotation mark throughout.
+   - The result goes in `Image Generation Tech Paper 2026-12-08c - finalchecks.docx`.
 2. Proofread and verify the equations. Make sure they and the text around them are clear, and that every variable has a good, meaningful letter or name. This includes Richard's two comments: [m] "what does s stand for?" (equation 1) and [p] "What is def?" (the deff in equation 2).
    - The math was checked on 12/08 and is right. Claude's proposed renames, not yet approved or applied: in (1) call the set of rubric items R, not I, and say what U and s are; in (2) write D for the design effect and spell it out; in (3) use r, not h, for retries per rejection; (4) unchanged.
    - Do it in the same pass as items 4 and 13, because the numbers in (2) to (4) change with the new ratings.
