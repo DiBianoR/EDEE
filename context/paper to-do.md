@@ -1,10 +1,46 @@
 # Paper to-do
 
-Everything still open on the paper (the newest dated copy in `notes/paper/`, currently `Image Generation Tech Paper 2026-12-08b - finalchecks.docx`).
+Everything still open on the paper (the newest dated copy in `notes/paper/`, currently `Image Generation Tech Paper 2026-12-08c - finalchecks.docx`).
 Aim: finish all of it by Tuesday 2026-12-08.
 This is separate from the general to-do (`to-do list.txt`), which only points here.
 
 🔜=priority  🛠=WIP  🌗=partway  ✔=Done
+
+## From the 12/08 meeting: do these first
+
+Rob's notes from the meeting, in his order. All of it is to be done as soon as possible. Status as of the end of 12/08; the working copy is `Image Generation Tech Paper 2026-12-08c - finalchecks.docx` (the 08b copy went out to the meeting and is not to be edited).
+
+Still to do, biggest first: 4 and 13 (new ratings, 2026-09-09 only), 2 (equations, with the new numbers), 3 (time), 11 and 12 (two new figures), then refresh the source comments, the figure list and the Excel table. Also send Candace the note under 13.
+
+Figure numbers changed on 12/08: Fig. 10 was removed, so the old Figs. 11, 12 and 13 are now Figs. 10, 11 and 12. The Excel sourcing table and `notes/paper/figures-in-paper.md` still use the old numbers until they are refreshed.
+
+1. Process Richard's changes. They are 17 comments, lettered [a] to [q], on his Google Docs copy of the 12-02 paper (https://docs.google.com/document/d/1Zg7EGsBkBZqGu4pRxJwiGmTHnEG45ZRJ/edit); he changed no text. Where each one stands:
+   - Resolved before 12/08 (9): [b] the "(authors, date)" citation, [d] Fig. 1 readable, [g] figure labels, [h] and [i] subsection titles (Rob, 12/08: 4.4 stays "Near Misses"; a section on the rubrics themselves is Candace's, with her definitions), [k] paragraph alignment in 5.1, [l] the old Table 1 bracket, [n] the Pr() equation (removed), [o] the 32.7% bracket.
+   - Settled on 12/08 (5): [a] K-14 or K-12 in the abstract: asked Candace. [c] done in 08c: "using Nano Banana Pro or another current image generation model". [e] a sample of each phase's input and output: future work. [j] Fig. 10 removed. [q] the disclaimers bracket: deleted from 08c; nobody has another limitation to add, so it is under Future work as a possible item.
+   - Moved into item 2, the equations (2): [m] "what does s stand for?" and [p] "What is def?".
+   - Waiting on Candace (1): [f] the rubric definitions. With that, Richard's list is closed.
+2. Proofread and verify the equations. Make sure they and the text around them are clear, and that every variable has a good, meaningful letter or name. This includes Richard's two comments: [m] "what does s stand for?" (equation 1) and [p] "What is def?" (the deff in equation 2).
+   - The math was checked on 12/08 and is right. Claude's proposed renames, not yet approved or applied: in (1) call the set of rubric items R, not I, and say what U and s are; in (2) write D for the design effect and spell it out; in (3) use r, not h, for retries per rejection; (4) unchanged.
+   - Do it in the same pass as items 4 and 13, because the numbers in (2) to (4) change with the new ratings.
+3. Cover time, if we haven't: maybe a graph like the cost breakdown. Point to make: time and cost may change, but the proportions are likely to carry.
+4. Update all tables and figures based on the new ratings. Confirmed 12/08: the new ratings are in the EDEE Batch Testing sheet, same tabs and columns. Against the 2026-10-28 copy the figures use, a rating changed on 39 of 55 runs in 2026-09-09 Gemini, 31 of 55 in 2026-09-10 GPT and 33 of 55 in 2026-09-28 no agent, including scaffold Artistic Style ratings on the first two. 2026-09-23 Gemini+Rubrics has not changed at all. To do: take a fresh copy, rerun every quality number, figure and Table 1, and update the text.
+5. ✔ for now (12/08). Which tabs the data came from: not in the text. Each figure caption and the table caption in 08c carries a Word comment (author "Data source") naming the tabs, with the link to the sheet, so Candace can go straight to the source. 11 comments. They have to be refreshed after items 4 and 13 change which tabs the rubric figures use.
+6. ✔ (12/08) It was Fig. 1. The human blocks have their own shade, a fourth brightness, and the legend says "Reviewer or inspector agent". In 08c.
+7. ✔ (12/08) Fig. 3: whiskers removed; the caption no longer mentions them; the total still reads "$0.51 ± $0.01". The bars were not lightened, since the whiskers were the reason. In 08c.
+8. ✔ (12/08) Fig. 6: the two pictures now span the text width, each 2.33 in wide (they were 1.25 in). In 08c.
+9. ✔ (12/08) Fig. 8: whiskers removed from both panels, since the bars are reported counts; caption updated. In 08c.
+10. ✔ (12/08) Fig. 10 is out. Section 4.5 keeps its paragraph, which now gives the two costs in words: "(mean cost per run $0.47 with Gemini and $0.42 with gpt-image-2)". Where the time graph goes is part of item 3.
+11. A follow-up figure to the old Fig. 13 (now Fig. 12), right after it: Gemini with no agent against EDEE with Gemini. Rob, 12/08: a multi-panel graph in the same style showing the reasons to prefer one over the other: time per usable diagram, mathematical accuracy, and image quality. Cost per usable diagram is already in Fig. 12, so it is not drawn again; the usable rate appears only as a small note or label, not as its own graph.
+12. Rubric pass rates by generator, on the current six items, for Gemini with no agent, EDEE, and human (a bar chart like Fig. 10's).
+   - "Human" is the human-drawn or human-selected illustrations currently in the textbook, rated on the same six items. Candace's email of 12/08 gives the pass rates: Mathematical Accuracy 0.895, Support Context Understanding 0.909, Support Context-Math Connection 0.636, Artistic Style 0.864, Simplicity 0.409, Text, Organization, and Labels 0.800.
+   - Still needed from Candace before it can be drawn with whiskers or compared on "usable": how many illustrations were rated (the fractions look like about 19 to 22, not the same for every item), and how many passed all six.
+13. Most rigorously tested tabs: 2026-09-09 Gemini, 2026-09-10 GPT and 2026-09-28 Gemini+Rubrics-No Agent. Two people have looked at every code and discussed where they disagree. So anything touching the rubrics should try to use only these tabs.
+   - Where things stand (12/08), so nobody forgets: every rubric number in the paper today pools 2026-09-09 Gemini with 2026-09-23 Gemini+Rubrics (107 runs), on the old single-coder ratings, and Table 1 compares 2026-09-23 with the 2026-09-28 no-agent batch. 2026-09-23 is the one tab in that set that has not been double-checked.
+   - Decision (Rob, 12/08): for now, EDEE in rubric results means 2026-09-09 Gemini only (55 runs), against the 2026-09-28 no-agent control; 2026-09-10 GPT only where GPT is the subject. One wrinkle to state in the paper: 2026-09-09 ran the old rules and the control ran the rubric prompts.
+   - The way back to 107 runs: Candace says it is not hard to double-check more tabs if we tell her which. Only 2026-09-23 Gemini+Rubrics is needed. Once it is done, rerun on 2026-09-09 plus 2026-09-23 again.
+   - To do today or tomorrow: send Candace the note below.
+     - Draft: "For the rubric results we want to get back to the full 107 pipeline runs. Two of the three tabs we need are already double-checked (2026-09-09 Gemini and 2026-09-28 no agent). The one missing is 2026-09-23 Gemini+Rubrics: 55 runs, scaffold and illustration ratings. Could you and the second coder go over that tab the same way? Until then the paper's rubric numbers will use 2026-09-09 Gemini only, 55 runs."
+14. ✔ (12/08) "[any other disclaimers we want here?]": deleted from 08c. It was a question for Candace; no one has thought of another limitation to cover, so it is not actionable now. Listed under Future work as a possible item.
 
 ## What is left (as of 12/08)
 
@@ -22,7 +58,7 @@ Claude:
 
 Candace (the questions are in `context/next meeting items.md`):
 
-- The two rubric definitions, and any other disclaimers.
+- The two rubric definitions.
 - Artistic style ratings for the scaffolds (Fig. 5).
 - Her okay on Fig. 11 staying with Table 1 gone.
 - A look at the sentences around equations (1) to (4) and the figure captions, which Claude wrote.
@@ -71,7 +107,6 @@ Bracketed notes still in the paper:
 - "[Candace: define the two rubric items…]": Candace to define Support Context Understanding and Support Context-Math Connection; the other four only need listing. The note now sits at the end of the system description, just before Performance Demonstration, which is the last spot before rubric scores are first used.
 - "[There are 165 more rated runs available for this paragraph]": with Candace (12/03, goes out with the next update email). If she wants it, the sentence Claude proposes, in place of the bracket: "The same pattern appears in our older August runs, at a smaller size: 40.3% of correct scaffolds yielded a usable illustration, against 18.1% of incorrect ones (150 runs)." If she doesn't, just delete the bracket.
   - The numbers: August, 27 of 67 good scaffolds usable (40.3%) against 15 of 83 bad ones (18.1%), 150 fully rated runs of the 165. September, 34 of 46 (73.9%) against 4 of 61 (6.6%), 107 runs. August ran an earlier pipeline with different agent instructions, so we aren't sure the two are comparable.
-- "[any other disclaimers we want here?]"
 
 Also:
 
@@ -108,6 +143,8 @@ Held back so the paper can be wrapped up; not part of this week.
 
 Moved here on 12/08:
 
+- Possible: other limitations or disclaimers for 5.5. The bracket asking for them was deleted on 12/08 because nobody had one to add.
+- A sample of the input and of each phase's output, following one problem through the six phases (Richard's comment [e], at Phase 3). A new figure or table of about half a page.
 - Gemini versus GPT by rubric: a graph of rubric adherence for each image model, side by side or as the difference. From the 12/01 meeting; the paper keeps only the cost graph (Fig. 10). The `2026-09-10 GPT` tab is rated: 55 scaffolds and 55 illustrations.
 - Analyses that were planned and computed but left out of the paper. Nothing in the paper is half-written because of them; they are extra points. Details in `notes/paper/section-plan.md`.
   - M4: the problem-by-problem comparison of the pipeline with a single call, with paired tests and the unused figure `quality_per_problem`. The paper has only the 32.7% against 3.6% sentence.
