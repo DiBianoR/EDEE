@@ -26,20 +26,13 @@ These go out with the daily update email; they don't wait for Tuesday. Figure nu
 
 Cross each off when it's answered, and carry the answer into `paper to-do.md`.
 
-Sent 12/03:
+Candace answered the 12/03 batch on 12/07, and her answers are in `paper to-do.md`. Closed: Fig. 6 stays as it is, Fig. 8 is okay, Fig. 12 keeps its title, and error bars go on every graph as standard error of the mean. Still open:
 
-- Candace: Fig. 6, the Fluffy scaffold and final image from an early run. Does she want it redone? (The angle is off, but we do discuss that in the paper.)
-- Candace and Richard: Fig. 8 (`quality_near_miss`), runs by number of rubric items failed, and which item the near-misses failed. Okay as it is?
-- Candace: Table 1 is our only source on the previous method. We'd like the paper to refer back to it (ControlNet, Flux, Python), but all we have is the 15 pass rates printed in Table 1, nothing behind them. Does she have the per-image scores for those 1,000 images each, or anything else on the earlier method we can cite?
-- Candace: Fig. 11 (`quality_table1_bounds_v2`), Table 1 drawn as bars.
-  - Is the graph redundant with Table 1? Should we keep just one of them, and which?
-  - The "All five" bars are a ceiling, not a measurement. Table 1 gives a pass rate for each of the five items on its own. It doesn't say how many images passed all five at once, and that can't be worked out from the five rates; the most we can say is that it can't be higher than the lowest of them (13% ControlNet, 9% Flux, 10% Python). Does she want those bars at all? If she has the per-image scores we can put the real number there. If not, we can drop them and show only the average.
-- Candace and Richard: the title of Fig. 12 (`quality_three_way_v2`). Options:
-  - "Usable illustrations by scaffold quality" (on the picture now)
-  - "A good scaffold is what makes the illustration usable"
-  - "Usable rate with no scaffold, a bad scaffold and a good scaffold"
-  - "A scaffold only helps if it is correct" (the old one)
-- Candace: the whiskers on the Fig. 12 bars are 95% confidence intervals. Is that the way she wants them shown? And does she want confidence intervals on every graph? Right now only Fig. 12 has them; Fig. 10 has standard-error whiskers and the rest have nothing. What each graph could carry is in the notes at the bottom of `paper to-do.md`.
-- Candace: still waiting on artistic style ratings for the scaffolds (Fig. 5). Without them the scaffold dot for Artistic style stays off the graph.
+- Candace: Fig. 11 stays and Table 1 is out of the paper (12/08). A line saying the five categories in Fig. 11 are the earlier rubric still has to be written. Is that okay with her?
+- Candace: artistic style ratings for the scaffolds (Fig. 5). On 12/07 she said later that day; not in the sheet as of 12/08. Without them the scaffold dot for Artistic style stays off the graph.
+- Candace, asked with the 12/03 draft and not answered: the two rubric definitions (Support Context Understanding, Support Context-Math Connection), and whether she wants any other disclaimers.
 
 ## To mention or show
+
+- Candace: from her per-image scores, the share of images that passed all five of the earlier categories is 6.0% for ControlNet (60 of 1,008), 2.8% for Flux (28 of 996) and 3.7% for Python (37 of 987). Fig. 11 now shows these in place of the "at most" bars.
+- Candace: every graph now has standard-error whiskers except Fig. 2, which is a pie. Fig. 8 has them too, so it differs a little from the one she okayed.
