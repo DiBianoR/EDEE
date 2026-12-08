@@ -1,69 +1,32 @@
 # Paper to-do
 
-Everything still open on the paper (the newest dated copy in `notes/paper/`, currently `Image Generation Tech Paper 2026-12-08.docx`).
+Everything still open on the paper (the newest dated copy in `notes/paper/`, currently `Image Generation Tech Paper 2026-12-08b - finalchecks.docx`).
 Aim: finish all of it by Tuesday 2026-12-08.
 This is separate from the general to-do (`to-do list.txt`), which only points here.
 
 🔜=priority  🛠=WIP  🌗=partway  ✔=Done
 
-## Schedule, 12/01 to 12/08
+## What is left (as of 12/08)
 
-Times are Rob's time, rough. Full days are about 3 hours; today is half. Claude items run alongside and don't count.
-Candace gets one draft at the end of each day. Everything new is finished by Friday; Monday is kept for her revisions and whatever she adds; the weekend is unscheduled overflow.
-The full list of items, with detail, follows this schedule.
+The day-by-day schedule for 12/01 to 12/08 is gone; what it had left is below. Detail for each item is further down.
 
-### Tue 12/01 (half day, about 1.5 h): decisions that unblock the rest
+Rob:
 
-- ✔ (done 12/03) Rob, 45 min: figure decisions. Go figure by figure and mark keep, cut or change, using the per-figure notes below. Includes: cut "Table 1 as published"? One Gemini-versus-GPT graph or a rubric-adherence version? Is Fig. 2 enough for scaffold next to final?
-- ✔ (done 12/03) Rob, 20 min: do-or-drop pass on the optional work. Outcome: rules versus rubrics, other post-run issues, double-scoring, the four older items and content-defined products moved to Future work; the four teacher tabs and the August runs go to Candace; the procedure section is done. The failure-class sentence goes to Candace too.
-- ✔ (sent 12/03) Rob, 15 min: send Candace draft 1 with her asks: the two rubric definitions, any disclaimers, and whether she can double-score.
-- ✔ (found 12/03) Claude: find citations for the 1-10-100 rule and for the generate-hundreds-and-pick workflow.
-- Claude: build one table sourcing every number in every graph, for Candace. No longer held, now that Fig. 11 is settled (12/08). A start: `notes/paper/figures-in-paper.md` lists the image, script and numbers file behind each figure; the number-by-number table is not built.
+- A human has to verify every reference before this goes out: open each one and confirm the authors, title, venue, year and that it says what the paper cites it for. Hallucinated references are humiliating. Notes on what Claude has and has not checked are in `notes/paper/citations/README.md`.
+- Read the whole paper through once (12/08, after this session or after the meeting), then send it to Candace.
 
-### Wed 12/02 (about 3 h): text, first half
+Claude:
 
-- ✔ (done 12/03) Subsection headers, in the three long sections.
-- ✔ (done 12/03) Architecture cleanups: reviewer versus inspector, and the org chart said twice.
-- ✔ (decided 12/03: leave as is) Perspective bias: own paragraph, passing mention, or artistic model bias in general.
-- ✔ (done 12/03) Claude (was Rob's): put in the 1-10-100 citation and the professional-workflow sentence with its citations.
-- ✔ (done 12/03) Cost paragraph: the 90% is stated and the bracket deleted. The repair-loop point is dropped (now under Future work).
-- ✔ (done 12/03) Rob: review Claude's first batch of redone figures (the cost ones).
-- ✔ (done 12/03) Claude: redo the cost figures to Tuesday's decisions: big, black and white compatible. Includes the `cost_1_10_100` and `cost_retries` changes. Error bars were split off as a later item (see Figures).
-- ✔ Send Candace draft 2: folded into the one draft sent 12/03.
+- ✔ (done 12/08) Consistency check and formatting pass, on the `2026-12-08b - finalchecks` copy. What was checked, changed and flagged is under Text.
+- ✔ (done 12/08) One table sourcing every number in every graph, for Candace: `notes/paper/Figure number sources 2026-12-08.xlsx`. Rob to send it to her.
 
-### Thu 12/03 (about 3 h): text, second half. All wording final tonight
+Candace (the questions are in `context/next meeting items.md`):
 
-- Rob, 45 min: reword the sentences around equations (1) to (4). (The Table 1 decision was applied 12/08: Table 1 and equation (2) are out.)
-- Rob, 30 min: clear the Metrics brackets: which usable rate that sentence quotes, the 165 August runs, the disclaimers.
-- Rob, 45 min: write the paragraphs kept on Tuesday, and the Gemini-versus-GPT caveat sentence. Put in Candace's rubric definitions.
-- ✔ (done 12/03) Rob: review Claude's second batch of figures (the quality ones and Gemini versus GPT).
-- ✔ (12/08) Sunny O's: images gathered from the job archive, Rob picked five, and the row is in the paper as Fig. 7. Still open from this line: pick the scaffold and final pair for a side-by-side figure, if we still want one.
-- ✔ (done 12/03) Claude: redo the quality figures, the Gemini-versus-GPT graph, and the `quality_drift` fixes.
-- ✔ (done 12/08) Claude: draft a first version of the six-phase diagram.
-- Send Candace draft 3: text complete.
-
-### Fri 12/04 (about 3 h): figures complete. Nothing new starts after today
-
-- ✔ (12/08) Six-phase diagram: Rob approved Claude's draft as drawn, and it is in the paper as Fig. 1.
-- Rob, 30 min: final figure corrections.
-- Rob, 30 min: fold in Candace's comments on drafts 1 to 3.
-- Rob, 30 min: read the whole paper through once the figures are in.
-- Claude: sunny O's grid, scaffold-beside-final figure, Gemini or GPT labels on images. Put every final figure into the paper; number the figures, write captions, fix every in-text reference. Consistency check: numbers in the text against the figures and data files, leftover brackets, citation order.
-- Send Candace draft 4: the complete paper.
-
-### Sat 12/05 and Sun 12/06: nothing scheduled
-
-Overflow if a weekday slips.
-
-### Mon 12/07 (about 3 h, reserved): revisions only
-
-- Rob: Candace's comments on the complete draft, and the extra items she adds.
-- Claude: re-run the consistency check after the edits; final formatting pass.
-- Send Candace draft 5: final, for sign-off.
-
-### Tue 12/08: sign off at the meeting
-
-Typo-level fixes only.
+- The two rubric definitions, and any other disclaimers.
+- Artistic style ratings for the scaffolds (Fig. 5).
+- Her okay on Fig. 11 staying with Table 1 gone.
+- A look at the sentences around equations (1) to (4) and the figure captions, which Claude wrote.
+- The questions not yet sent: the four teacher tabs, the August runs, the failure-class sentence, double-scoring as future work, and whether images need a Gemini or GPT label.
 
 ## Figures
 
@@ -95,13 +58,11 @@ Still to do:
 
 - ✔ (12/08) Everything is black and white compatible: the v3 figures are hatched or directly labelled, and Rob judged the pie (Fig. 2) safe as drawn.
 - ✔ (done 12/08) Error bars on every graph, as standard error of the mean (Candace, 12/07). Figs. 3, 4, 5, 8, 9, 10, 11, 12 and 13 have them. Fig. 2 is a pie and has none; Rob decided on 12/08 to leave it that way. The captions still have to say what the whiskers are; each picture says it in a footnote for now.
-- Source all numbers for graphs. (Candace is going to look at this too.) Values and method per figure are in `notes/paper/cost_breakdown/README.md` and `notes/paper/quality_breakdown/README.md`; every v2 figure also has its plotted numbers in `data/figure_values/<figure>_v2.csv`. Which image file, script and numbers file is behind each figure: `notes/paper/figures-in-paper.md`.
+- ✔ (12/08) Source all numbers for graphs: `notes/paper/Figure number sources 2026-12-08.xlsx`, built by `notes/paper/figure_number_sources.py` from the figures' own numbers files. 130 numbers: every one a graph shows, printed or only drawn, plus Table 1, each with its exact value, standard error, count, how it is computed, the runs it comes from, and the file and script behind it. Candace is going to look at this too.
 
 From the 12/01 meeting:
 
-- Show the scaffolding next to the final image at least once in the paper. Fig. 2 (Fluffy) already has both, stacked, from an early run; decide whether that counts or redo it side by side with a current example.
-- Gemini versus GPT (12/03: one cost graph kept, the rubrics panel dropped; the rest of this is still open): keep one graph with the paragraph, since it's a topic of primary interest, but explore other options that show rubric adherence for each model. Could show them side by side; showing the relative difference is probably more instructive. (The `2026-09-10 GPT` tab is rated: 55 scaffolds and 55 illustrations.)
-- When presenting an image, mark it as Gemini or GPT (small label).
+- When presenting an image, mark it as Gemini or GPT (small label). Rob decided against a note on Fig. 7 (12/08) and doesn't think it matters; to ask Candace at the meeting.
 
 ## Text
 
@@ -114,13 +75,17 @@ Bracketed notes still in the paper:
 
 Also:
 
-- Gemini versus GPT paragraph: add the caveat from the old notes, that our workflow deals with a couple of very specific image-to-image cases, object replacement and sketch-to-image generation.
 - The failure class: with Candace (12/03, goes out with the next update email). Rob doesn't like it. Nothing about it is in the paper now. The proposal is one sentence in the limitations paragraph, after "…in order to establish first principles and common error modes.": "Three of the eleven problems produced no usable diagram with or without the pipeline, and all three ask for a scale drawing of a composite shape." Claude's sentence. If she says no, it moves to Future work.
-- Reword the Phase 6 paragraph, "Phase 6, Final Output and Reporting, …"; Claude wrote it (12/03).
-- Reword the sentences around equations (1) to (4); Claude wrote them. Equation (2) was removed on 12/08 and the rest renumbered. That includes the new one after equation (1): "By this count, 6.0% of ControlNet images, 2.8% of Flux and 3.7% of Python passed all five of the earlier categories (Fig. 11)."
-- In 5.1, turn the bracketed note "[Note: the five categories in Fig. 11 are the earlier rubric; …]" into a sentence, then delete the bracket. Candace's point (12/07) was that the change of categories is confusing.
-- Captions: Figs. 2 to 5 and 7 to 13 now have real captions, written by Claude from the titles on the pictures (12/08). Reword any that don't read right. The list is in `notes/paper/figures-in-paper.md`.
-- Paragraphs written only in part: M1, M4, M6, M9. Details and status lines are in `notes/paper/section-plan.md`. (Of the three never written, P12 and P8b are in Future work, and M10 is the failure-class item above.)
+- Closed for now (Rob, 12/08), possible later: reword the sentences around equations (1) to (4), which Claude wrote, including the one after equation (1), "By this count, 6.0% of ControlNet images, 2.8% of Flux and 3.7% of Python passed all five of the earlier categories (Fig. 11)." Candace is being asked to look at them.
+- Closed for now (Rob, 12/08), possible later: reword the captions on Figs. 2 to 5 and 7 to 13, which Claude wrote from the titles on the pictures. Candace is being asked to look at them. The list is in `notes/paper/figures-in-paper.md`.
+
+References (12/08):
+
+- There are 36 now, numbered in order of first citation. Two were added in the Introduction on 12/08, and that moved every number from 9 up.
+  - [9] is the blinded paper that was [16]. The Introduction's placeholder "(authors, date)" now cites it. That is Claude's reading of which blinded paper was meant (the one with the technical details of the earlier image trials); Candace to confirm.
+  - [10] is new: Coteach, the web page at https://coteach.ai/, opened and checked on 12/08.
+  - [11] to [13] are the three blinded interview papers that were [9] to [11]. The four blinded entries all read "Removed for blinding.", so when they are filled in, remember the order changed.
+  - Everything else moved up by one: the ADK and Rensin references are [26] and [27], n8n, the Gemini API and Cloud Run are [28] to [30], Boehm and Basili is [31], mode collapse is [32] to [34], the Copyright Office decision is [35] and Oppenlaender is [36].
 
 ## Data and decisions
 
@@ -140,6 +105,14 @@ Held back so the paper can be wrapped up; not part of this week.
   - A lead: the 17 runs are bunched. Two of the eleven problems account for 12 of them, and five problems never lose accuracy at all.
   - What is missing: what the image model actually changes in those runs (perspective, proportions, labels, counts), why those two problems, and why the final image review lets them through. Start by looking at the 17 pairs side by side.
 - Upgrade the human-agent collaboration numbers in Fig. 13 from an estimate to a measurement. Candace confirmed on 12/01 that 90% usable is reasonable. To measure: the usable rate with a person in the loop, how many retries a rejection really takes (2 is assumed), and the cost per run.
+
+Moved here on 12/08:
+
+- Gemini versus GPT by rubric: a graph of rubric adherence for each image model, side by side or as the difference. From the 12/01 meeting; the paper keeps only the cost graph (Fig. 10). The `2026-09-10 GPT` tab is rated: 55 scaffolds and 55 illustrations.
+- Analyses that were planned and computed but left out of the paper. Nothing in the paper is half-written because of them; they are extra points. Details in `notes/paper/section-plan.md`.
+  - M4: the problem-by-problem comparison of the pipeline with a single call, with paired tests and the unused figure `quality_per_problem`. The paper has only the 32.7% against 3.6% sentence.
+  - M6: which rubric items a correct scaffold improves. Holding the problem fixed, only two of the six hold up (Support Context Understanding and Text, Organization and Labels); mathematical accuracy does not. Also the odds ratio of 14.1 and the unused figure `quality_scaffold_items`. The paper has only the 46-point sentence.
+  - M9: the two-by-two table of AI inspection against human rating. The paper has only the 92 / 56 sentence. (The repair-loop point from the same plan entry is listed below.)
 
 Moved here by the do-or-drop pass (12/03):
 
@@ -182,6 +155,15 @@ Moved here by the do-or-drop pass (12/03):
 - ✔ "binding constraint" in 4.4 now reads "primary constraint", matching Fig. 8 (12/08). It was the only place.
 - ✔ Fig. 1 redone (12/08): the six-phase diagram replaces the n8n screenshot, at 4.8 by 4.3 in. Built from `main_workflow_nodes/STRUCTURE.md`, `config.js` and the paper's phase paragraphs. Simplified on purpose: an agent doing two jobs is drawn as two blocks; in phase 3 the reviewers and inspectors carry a dark "Manager" top; the scaffold's user review is drawn between phases 3 and 4. Caption now ends "…workflow, in six phases" in place of "…workflow in n8n".
 - ✔ Fig. 7 is the continuum of sunny cereal boxes (12/08), in place of the single box. Source: the job archive bucket, 86 cereal-box runs, 35 with a final image, 17 of them sun or morning themed (16 of the 24 pipeline runs since 8 September). Details in `notes/paper/sunny_cereal/README.md`. One shrinking row, 4.8 by 1.1 in; the paper stays at 19 pages.
+- ✔ The rubric-change note in 5.1 is a sentence now (Rob, 12/08): "Note: the five categories in Fig. 11 are an early version of the rubric; the rest of the paper uses the current six rubric items."
+- ✔ The Phase 6 paragraph stays as Claude wrote it (Rob, 12/08).
+- ✔ Scaffold next to the final image: Fig. 6 (Fluffy) shows both, and Candace said on 12/07 it is fine as it is.
+- ✔ Partly written paragraphs (M1, M4, M6, M9) checked on 12/08: the paper has no half-written paragraph. What the plan called "partly in" is extra analysis that was left out (now under Future work), plus the rubric definitions, which are waiting on Candace.
+- ✔ Gemini-versus-GPT caveat is in 4.5, in Rob's wording (12/08).
+- ✔ Consistency check (12/08), on `Image Generation Tech Paper 2026-12-08b - finalchecks.docx`. Every number in the text was recomputed from the data files or matched to a figure's numbers file, and all agree: the pie shares, the phase costs, the retry rates and costs, the scaffold-to-illustration drop, the near-miss counts, 35.5% to 55.1%, the old-rubric 6.0%, 2.8% and 3.7%, all of Table 1 and its ratios, the design effect, 73.9% / 6.6% / 3.6% and the 46 points, the human-agent equation values, $1.42, and the 92 and 56. The 35 references are all cited. Three brackets remain: the rubric definitions, the 165 August runs, and other disclaimers.
+- ✔ Formatting pass (12/08), mechanical only, no rewording: citations renumbered into order of first appearance (the ADK and Rensin references are now 25 and 26; n8n, the Gemini API and Cloud Run are 27 to 29); a space before every citation, "[6, 7]" and "[9–11]"; a missing full stop in 3.4; two double spaces; curly quotes on ‘Average of the five’; "previously-developed"; "N8N" to "n8n"; five ragged-right paragraphs in 4.1 and 4.2 justified; the reference list made uniform (no trailing full stops, "arXiv:" throughout, the Gemini Team entry put in the same form as the rest). Still 19 pages.
+- ✔ The eight things the consistency check flagged are settled (12/08). Fixed in the final-checks copy: "of the cost of a run"; the models now read Gemini 3.1 Pro, 3.7 Flash and 3.5 Flash-Lite, with the same models for image analysis and Gemini 3 Pro Image for generation and image-to-image (from `config.js` and the run logs); the abstract says "some current examples, initial metrics for the current system, and some metrics from a prior iteration"; the two missing citations in the Introduction; seven typos. Rob reworded the cereal sentence himself. Left as they are, on Rob's call: "performance increase or cost savings" in 4.5, the $0.50 and $0.51 totals in Figs. 2 and 3, and the Introduction's "currently working on systematic evaluation", which is still true.
+- ✔ The number-sourcing table for Candace is built (12/08): `notes/paper/Figure number sources 2026-12-08.xlsx`, four sheets (Read me, Numbers, Data sources, Figures). Rerun `figure_number_sources.py` after any figure is redrawn.
 - ✔ Do-or-drop pass on the optional work (12/03). The procedure and architecture section is done, with Phase 6 added.
 - ✔ Taken out of the paper (12/03): the GPT clause in the scaffold-versus-illustration sentence, the "[Remove green arrows…]" note, and the "[more analysis, discuss with Candace]" note (now under Future work).
 

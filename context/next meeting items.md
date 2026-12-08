@@ -21,6 +21,10 @@ These go out with the daily update email; they don't wait for Tuesday. Figure nu
   - August ran an earlier version of the pipeline, and we aren't sure whether the prompts were different enough that it's significant. Does she want a sentence on it in the paper, or leave it out?
 - Candace: a possible sentence for the limitations paragraph. "Three of the eleven problems produced no usable diagram with or without the pipeline, and all three ask for a scale drawing of a composite shape." Nothing about this is in the paper now. Rob doesn't like it. Does she want it in?
 - Candace, a suggestion for future work: double-score about 30 of the rated images, so a later paper can report inter-rater reliability. It takes a second rater about an hour. This paper just says no image was scored by two raters.
+- Candace: Claude wrote the sentences around equations (1) to (4) and the captions on Figs. 2 to 5 and 7 to 13. Could she read them over and change anything she doesn't like? Rob is fine with them as they are.
+- Candace: should each generated image be marked as Gemini or GPT? Fig. 7's six cereal boxes were all rendered by the GPT image model and the caption doesn't say so. Rob doesn't think it matters: the planning agents pick the theme before any image model runs.
+- Candace: the Introduction had a placeholder, "(authors, date)", after "these visuals often lack the technical accuracy needed for domains like mathematics and science". It now cites the blinded paper with the technical details of the earlier image trials (reference [9], which was [16]). Is that the paper she meant?
+- Candace: a reference for Coteach was added, the web page at coteach.ai. Does she have a better one, such as a paper?
 
 #### Outstanding: sent, waiting on an answer
 
@@ -28,11 +32,12 @@ Cross each off when it's answered, and carry the answer into `paper to-do.md`.
 
 Candace answered the 12/03 batch on 12/07, and her answers are in `paper to-do.md`. Closed: Fig. 6 stays as it is, Fig. 8 is okay, Fig. 12 keeps its title, and error bars go on every graph as standard error of the mean. Still open:
 
-- Candace: Fig. 11 stays and Table 1 is out of the paper (12/08). A line saying the five categories in Fig. 11 are the earlier rubric still has to be written. Is that okay with her?
+- Candace: Fig. 11 stays and Table 1 is out of the paper (12/08). 5.1 now says the five categories in Fig. 11 are an early version of the rubric. Is that okay with her?
 - Candace: artistic style ratings for the scaffolds (Fig. 5). On 12/07 she said later that day; not in the sheet as of 12/08. Without them the scaffold dot for Artistic style stays off the graph.
 - Candace, asked with the 12/03 draft and not answered: the two rubric definitions (Support Context Understanding, Support Context-Math Connection), and whether she wants any other disclaimers.
 
 ## To mention or show
 
+- Candace: the table sourcing every number in every graph is ready, as an Excel file (`notes/paper/Figure number sources 2026-12-08.xlsx`). She said she wanted to look at this.
 - Candace: from her per-image scores, the share of images that passed all five of the earlier categories is 6.0% for ControlNet (60 of 1,008), 2.8% for Flux (28 of 996) and 3.7% for Python (37 of 987). Fig. 11 now shows these in place of the "at most" bars.
 - Candace: every graph now has standard-error whiskers except Fig. 2, which is a pie; Rob is keeping the pie as it is. Fig. 8 has them too, so it differs a little from the one she okayed.
