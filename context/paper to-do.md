@@ -39,12 +39,12 @@ The full list of items, with detail, follows this schedule.
 - ✔ (done 12/03) Rob: review Claude's second batch of figures (the quality ones and Gemini versus GPT).
 - Rob, 30 min: gather the sunny O's images and pick the scaffold and final pair; hand both to Claude.
 - ✔ (done 12/03) Claude: redo the quality figures, the Gemini-versus-GPT graph, and the `quality_drift` fixes.
-- Claude: draft a first version of the six-phase diagram for Friday.
+- ✔ (done 12/08) Claude: draft a first version of the six-phase diagram.
 - Send Candace draft 3: text complete.
 
 ### Fri 12/04 (about 3 h): figures complete. Nothing new starts after today
 
-- Rob, 90 min: five-phase diagram in the PaperBanana look, starting from Claude's draft.
+- ✔ (12/08) Six-phase diagram: Rob approved Claude's draft as drawn, and it is in the paper as Fig. 1.
 - Rob, 30 min: final figure corrections.
 - Rob, 30 min: fold in Candace's comments on drafts 1 to 3.
 - Rob, 30 min: read the whole paper through once the figures are in.
@@ -75,8 +75,8 @@ Third-round pictures were drawn on 12/08, after Candace asked for error bars on 
 
 Where each figure stands:
 
-- Fig. 1, workflow diagram: later. See the five-phase item below.
-- Fig. 2, `cost_categories_pie`: keep as is. The $0.50 is right: $0.503 is the mean over all 365 Gemini pipeline runs.
+- Fig. 1, workflow diagram: redrawn 12/08 as six bands, one per phase (`notes/paper/phase_diagram/phase_diagram.png`), and in the paper in place of the n8n screenshot. Rob approved it as drawn; it was not restyled after the PaperBanana diagram Candace mentioned.
+- Fig. 2, `cost_categories_pie`: keep as is. The $0.50 is right: $0.503 is the mean over all 365 Gemini pipeline runs. Rob, 12/08: it stays a pie, with no error bars, and it is black and white safe as drawn (the segments are separated and each has a label pointing to it).
 - Fig. 3, `cost_1_10_100_v2`: one bar for all Gemini pipeline runs, with the six phases as bands behind it and the 1-3 and 4-6 halves bracketed on top. The text's 1-3 and 4-6 split is left alone.
 - Fig. 4, `cost_retries_v2`: mean cost of one retry only, with the average retries per run written inside each bar ("0.40 retries per run").
 - Fig. 5, `quality_drift_v2`: Gemini only, legend moved off the plot. In v3 the scaffold and illustration dots sit side by side so their whiskers don't cover each other.
@@ -84,7 +84,7 @@ Where each figure stands:
 - Fig. 6, Fluffy example: stays as it is (Candace, 12/07).
 - Fig. 7, `sun_cereal`: not a generated graph. The continuum of sunny O's is its own item below.
 - Fig. 8, `quality_near_miss_v2`: content okayed 12/03; the type is larger, the two panels no longer run into each other, and the right panel is titled "The primary constraint". Candace okayed it 12/07. The v3 adds a whisker to each count, so it is no longer exactly the picture she okayed.
-- Fig. 9, `quality_leverage_v2`: retitled "Usable rate if one rubric item always passed", legend moved below the plot. Rob to settle the title.
+- Fig. 9, `quality_leverage_v2`: retitled "Usable rate if one rubric item always passed", legend moved below the plot. Title settled (Rob, 12/08).
 - Fig. 10, `cost_gemini_vs_gpt_v2`: the rubrics panel is gone; one panel, the 09-09 Gemini and 09-10 GPT batches.
 - Fig. 11, `quality_table1_bounds_v3`: stays (Rob, 12/08); Table 1 is out of the paper, as Candace asked for not both. It shows Table 1's five item rates, "Average of the five", and "All five passed", which is measured from Candace's per-image scores: ControlNet 6.0%, Flux 2.8%, Python 3.7%. Where the counts came from is in `notes/paper/quality_breakdown/README.md`.
   - Careful with the comparison: those three are "passed all five" on the earlier rubric; the pipeline's 35.5% is "passed all six" on the current one, on different problems.
@@ -93,11 +93,9 @@ Where each figure stands:
 
 Still to do:
 
-- Make everything black and white compatible. The v2 and v3 figures are; Fig. 2 (the pie) is not yet.
-- ✔ (done 12/08) Error bars on every graph, as standard error of the mean (Candace, 12/07). Figs. 3, 4, 5, 8, 9, 10, 11, 12 and 13 have them. Fig. 2 is a pie and has none: to give it error bars it would have to become a bar chart. The captions still have to say what the whiskers are; each picture says it in a footnote for now.
+- ✔ (12/08) Everything is black and white compatible: the v3 figures are hatched or directly labelled, and Rob judged the pie (Fig. 2) safe as drawn.
+- ✔ (done 12/08) Error bars on every graph, as standard error of the mean (Candace, 12/07). Figs. 3, 4, 5, 8, 9, 10, 11, 12 and 13 have them. Fig. 2 is a pie and has none; Rob decided on 12/08 to leave it that way. The captions still have to say what the whiskers are; each picture says it in a footnote for now.
 - Source all numbers for graphs. (Candace is going to look at this too.) Values and method per figure are in `notes/paper/cost_breakdown/README.md` and `notes/paper/quality_breakdown/README.md`; every v2 figure also has its plotted numbers in `data/figure_values/<figure>_v2.csv`. Which image file, script and numbers file is behind each figure: `notes/paper/figures-in-paper.md`.
-- Redo the phase diagram (Fig. 1); it's tiny. It has to show six phases now, to match the text. Candace saw an automatically generated tool with a good diagram of its own flow: match its aesthetics. Make it readable, then touch it up.
-  - Reference (Candace, 12/01 meeting): PaperBanana, the tool that drew its own diagram. Look at the flow diagram in the old PaperBanana paper.
 
 From the 12/01 meeting:
 
@@ -110,7 +108,6 @@ From the 12/01 meeting:
 
 Bracketed notes still in the paper:
 
-- "[vs control batch, 35.5% of all rated]": settle which usable rate that sentence quotes.
 - "[Candace: define the two rubric items…]": Candace to define Support Context Understanding and Support Context-Math Connection; the other four only need listing. The note now sits at the end of the system description, just before Performance Demonstration, which is the last spot before rubric scores are first used.
 - "[There are 165 more rated runs available for this paragraph]": with Candace (12/03, goes out with the next update email). If she wants it, the sentence Claude proposes, in place of the bracket: "The same pattern appears in our older August runs, at a smaller size: 40.3% of correct scaffolds yielded a usable illustration, against 18.1% of incorrect ones (150 runs)." If she doesn't, just delete the bracket.
   - The numbers: August, 27 of 67 good scaffolds usable (40.3%) against 15 of 83 bad ones (18.1%), 150 fully rated runs of the 165. September, 34 of 46 (73.9%) against 4 of 61 (6.6%), 107 runs. August ran an earlier pipeline with different agent instructions, so we aren't sure the two are comparable.
@@ -121,9 +118,7 @@ Also:
 - Gemini versus GPT paragraph: add the caveat from the old notes, that our workflow deals with a couple of very specific image-to-image cases, object replacement and sketch-to-image generation.
 - The failure class: with Candace (12/03, goes out with the next update email). Rob doesn't like it. Nothing about it is in the paper now. The proposal is one sentence in the limitations paragraph, after "…in order to establish first principles and common error modes.": "Three of the eleven problems produced no usable diagram with or without the pipeline, and all three ask for a scale drawing of a composite shape." Claude's sentence. If she says no, it moves to Future work.
 - Reword the Phase 6 paragraph, "Phase 6, Final Output and Reporting, …"; Claude wrote it (12/03).
-- "Support Context Understanding is the binding constraint": Fig. 8 now says "primary constraint". Match the text to it, or leave it.
 - Reword the sentences around equations (1) to (4); Claude wrote them. Equation (2) was removed on 12/08 and the rest renumbered. That includes the new one after equation (1): "By this count, 6.0% of ControlNet images, 2.8% of Flux and 3.7% of Python passed all five of the earlier categories (Fig. 11)."
-- Fix, in 5.1: "The Total column of Table 1 is the unweighted mean of five marginal rates, not the share of images that satisfied all five." Table 1 is gone, and the table now numbered 1 is the pipeline one, so this points at the wrong thing. The same numbers are the "Average of the five" bars in Fig. 11. Reword or delete; it needed more than a swap, so it was left for Rob.
 - In 5.1, turn the bracketed note "[Note: the five categories in Fig. 11 are the earlier rubric; …]" into a sentence, then delete the bracket. Candace's point (12/07) was that the change of categories is confusing.
 - Captions: Figs. 2 to 5 and 7 to 13 now have real captions, written by Claude from the titles on the pictures (12/08). Reword any that don't read right. The list is in `notes/paper/figures-in-paper.md`.
 - Paragraphs written only in part: M1, M4, M6, M9. Details and status lines are in `notes/paper/section-plan.md`. (Of the three never written, P12 and P8b are in Future work, and M10 is the failure-class item above.)
@@ -182,8 +177,11 @@ Moved here by the do-or-drop pass (12/03):
 - ✔ Error bars on every graph (12/08): the nine `_v3` pictures, with ±1 standard error whiskers, are in the 12-08 paper at the same sizes as before. Still 19 pages.
 - ✔ Fig. 11's "All five" bars are measured (12/08), from the per-image scores Candace shared: 6.0%, 2.8%, 3.7%.
 - ✔ Figure references and captions made final (12/08): in the text, "[Fig. 3: cost_1_10_100]" is now "Fig. 3" or "(Fig. 3)", still a linked cross-reference; every caption has real text in place of the image name. The image behind each figure is listed in `notes/paper/figures-in-paper.md`.
-- ✔ Table 1 removed (12/08). The old Table 2 is now Table 1, and its one reference in the text was updated. "Table 1 … shows" and "As can be seen from the table" now point at Fig. 11. The "[Do we want to put Fig. 11 instead of table 1?]" bracket is gone.
+- ✔ Table 1 removed (12/08). The old Table 2 is now Table 1, and its one reference in the text was updated. "Table 1 … shows" and "As can be seen from the table" now point at Fig. 11. The "[Do we want to put Fig. 11 instead of table 1?]" bracket is gone. Rob reworded the "Total column of Table 1" sentence to point at the "Average of the five" bars in Fig. 11.
 - ✔ Equation (2) removed (12/08), with its lead-in and the "at most 13%… 9%… 10%" sentence; the measured rates are stated in their place. Equations (3), (4), (5) are now (2), (3), (4). Nothing in the text referred to them by number.
+- ✔ The usable rate in 5.2 stays 32.7%, the batch matched to the single-call control, and the "[vs control batch, 35.5% of all rated]" bracket is gone (12/08). 5.4 gives the 35.5% for all rated runs.
+- ✔ "binding constraint" in 4.4 now reads "primary constraint", matching Fig. 8 (12/08). It was the only place.
+- ✔ Fig. 1 redone (12/08): the six-phase diagram replaces the n8n screenshot, at 4.8 by 4.3 in. Built from `main_workflow_nodes/STRUCTURE.md`, `config.js` and the paper's phase paragraphs. Simplified on purpose: an agent doing two jobs is drawn as two blocks; in phase 3 the reviewers and inspectors carry a dark "Manager" top; the scaffold's user review is drawn between phases 3 and 4. Caption now ends "…workflow, in six phases" in place of "…workflow in n8n".
 - ✔ Do-or-drop pass on the optional work (12/03). The procedure and architecture section is done, with Phase 6 added.
 - ✔ Taken out of the paper (12/03): the GPT clause in the scaffold-versus-illustration sentence, the "[Remove green arrows…]" note, and the "[more analysis, discuss with Candace]" note (now under Future work).
 

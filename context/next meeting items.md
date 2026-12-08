@@ -35,4 +35,4 @@ Candace answered the 12/03 batch on 12/07, and her answers are in `paper to-do.m
 ## To mention or show
 
 - Candace: from her per-image scores, the share of images that passed all five of the earlier categories is 6.0% for ControlNet (60 of 1,008), 2.8% for Flux (28 of 996) and 3.7% for Python (37 of 987). Fig. 11 now shows these in place of the "at most" bars.
-- Candace: every graph now has standard-error whiskers except Fig. 2, which is a pie. Fig. 8 has them too, so it differs a little from the one she okayed.
+- Candace: every graph now has standard-error whiskers except Fig. 2, which is a pie; Rob is keeping the pie as it is. Fig. 8 has them too, so it differs a little from the one she okayed.
