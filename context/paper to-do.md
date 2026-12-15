@@ -1,6 +1,6 @@
 # Paper to-do
 
-Everything still open on the paper (the newest dated copy in `notes/paper/`, currently `Image Generation Tech Paper 2026-12-08c - finalchecks.docx`).
+Everything still open on the paper (the newest dated copy in `notes/paper/`, currently `Image Generation Tech Paper 2026-12-09.docx`).
 Aim: finish all of it by Tuesday 2026-12-08.
 This is separate from the general to-do (`to-do list.txt`), which only points here.
 
@@ -14,10 +14,10 @@ Still to do, biggest first: 4 and 13 (new ratings, 2026-09-09 only), 2 (equation
 
 Figure numbers changed on 12/08: Fig. 10 was removed, so the old Figs. 11, 12 and 13 are now Figs. 10, 11 and 12. The Excel sourcing table and `notes/paper/figures-in-paper.md` still use the old numbers until they are refreshed.
 
-1. Process Richard's changes. NOT finished. His Google Docs copy of the 12-02 paper (https://docs.google.com/document/d/1Zg7EGsBkBZqGu4pRxJwiGmTHnEG45ZRJ/edit) has 88 items: 17 comments and 71 suggested edits. Claude first read it through a simplified view that hides suggested edits, wrongly reported "he changed no text", and processed only the 17 comments on 12/08. All 88 are listed, in document order, in `notes/paper/richard-suggestions-2026-12-08.md`.
+1. ✔ (12/09) Process Richard's changes. His Google Docs copy of the 12-02 paper (https://docs.google.com/document/d/1Zg7EGsBkBZqGu4pRxJwiGmTHnEG45ZRJ/edit) has 88 items: 17 comments and 71 suggested edits. Claude first read it through a simplified view that hides suggested edits, wrongly reported "he changed no text", and processed only the 17 comments on 12/08. All 88 are listed, in document order, in `notes/paper/richard-suggestions-2026-12-08.md`.
    - The 17 comments (16 Richard's, one Candace's): all dealt with, except the rubric-definitions bracket (Candace) and the two equation comments (item 2).
-   - The 71 suggested edits: 7 are already in the paper; 64 are open and have to be gone through with Rob, point by point, by question card. Two of them are blanket rules: no contractions, and one kind of quotation mark throughout.
-   - The result goes in `Image Generation Tech Paper 2026-12-08c - finalchecks.docx`.
+   - The 71 suggested edits: done 12/09. Rob accepted 51 and declined 10 (by question card); the rest were already in or moot. Two became rules for the whole paper: no contractions, and double quotation marks throughout. Each one's outcome is in `notes/paper/richard-suggestions-2026-12-08.md`.
+   - The result is in `Image Generation Tech Paper 2026-12-09.docx`, now the working copy.
 2. Proofread and verify the equations. Make sure they and the text around them are clear, and that every variable has a good, meaningful letter or name. This includes Richard's two comments: [m] "what does s stand for?" (equation 1) and [p] "What is def?" (the deff in equation 2).
    - The math was checked on 12/08 and is right. Claude's proposed renames, not yet approved or applied: in (1) call the set of rubric items R, not I, and say what U and s are; in (2) write D for the design effect and spell it out; in (3) use r, not h, for retries per rejection; (4) unchanged.
    - Do it in the same pass as items 4 and 13, because the numbers in (2) to (4) change with the new ratings.
@@ -37,7 +37,8 @@ Figure numbers changed on 12/08: Fig. 10 was removed, so the old Figs. 11, 12 an
    - Where things stand (12/08), so nobody forgets: every rubric number in the paper today pools 2026-09-09 Gemini with 2026-09-23 Gemini+Rubrics (107 runs), on the old single-coder ratings, and Table 1 compares 2026-09-23 with the 2026-09-28 no-agent batch. 2026-09-23 is the one tab in that set that has not been double-checked.
    - Decision (Rob, 12/08): for now, EDEE in rubric results means 2026-09-09 Gemini only (55 runs), against the 2026-09-28 no-agent control; 2026-09-10 GPT only where GPT is the subject. One wrinkle to state in the paper: 2026-09-09 ran the old rules and the control ran the rubric prompts.
    - The way back to 107 runs: Candace says it is not hard to double-check more tabs if we tell her which. Only 2026-09-23 Gemini+Rubrics is needed. Once it is done, rerun on 2026-09-09 plus 2026-09-23 again.
-   - To do today or tomorrow: send Candace the note below.
+   - (12/15) Candace is redoing 2026-09-23 with two coders and expects to finish in a day or two. Items 4 and 13 wait for it, so the rerun happens once, on 107 runs, not on 55 now and 107 again later.
+   - Sent in some form: Candace has the request. The original draft:
      - Draft: "For the rubric results we want to get back to the full 107 pipeline runs. Two of the three tabs we need are already double-checked (2026-09-09 Gemini and 2026-09-28 no agent). The one missing is 2026-09-23 Gemini+Rubrics: 55 runs, scaffold and illustration ratings. Could you and the second coder go over that tab the same way? Until then the paper's rubric numbers will use 2026-09-09 Gemini only, 55 runs."
 14. ✔ (12/08) "[any other disclaimers we want here?]": deleted from 08c. It was a question for Candace; no one has thought of another limitation to cover, so it is not actionable now. Listed under Future work as a possible item.
 

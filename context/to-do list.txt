@@ -2,6 +2,8 @@
 
 SHORT-TERM
 
+🔜 [12/15] Login / authentication: teachers are now using the system, and anyone with the link can start jobs that spend our Gemini credits. Add some kind of login, or access codes, plus per-user limits or quotas, so nobody can drain the credits or cause problems. Note: the state manager's endpoints are unauthenticated too.
+
 🔜 [12/01] Student workshop for young people: plan it, finished by mid-December. Brainstorm notes are in context/student workshop.md.
 
 [12/01] Feature requests: Candace is putting her latest ones in an Excel document. Work out how Claude gets access to it so they can go into this list. The standing aim is four or five feature requests implemented per week; paused the week of 12/01 for the paper, so not a priority until after 12/08.
