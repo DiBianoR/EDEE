@@ -1,6 +1,6 @@
 # Paper to-do
 
-Everything still open on the paper (the newest dated copy in `notes/paper/`, currently `Image Generation Tech Paper 2026-12-09.docx`).
+Everything still open on the paper (the newest dated copy in `notes/paper/`, currently `Image Generation Tech Paper 2026-12-15.docx`).
 Aim: finish all of it by Tuesday 2026-12-08.
 This is separate from the general to-do (`to-do list.txt`), which only points here.
 
@@ -10,7 +10,7 @@ This is separate from the general to-do (`to-do list.txt`), which only points he
 
 Rob's notes from the meeting, in his order. All of it is to be done as soon as possible. Status as of the end of 12/08; the working copy is `Image Generation Tech Paper 2026-12-08c - finalchecks.docx` (the 08b copy went out to the meeting and is not to be edited).
 
-Still to do, biggest first: 4 and 13 (new ratings, 2026-09-09 only), 2 (equations, with the new numbers), 3 (time), 11 and 12 (two new figures), then refresh the source comments, the figure list and the Excel table. Also send Candace the note under 13.
+Still to do (12/15): 4 and 13 wait for Candace's double-check of 2026-09-23. Meanwhile: 3 (time; the figure is drawn and waits on Rob), 2 (equations; letters and wording are in the 12-15 copy for Rob to vet, numbers wait for 4 and 13), 11 and 12 (two new figures; scripts can be written now, final numbers wait). Then refresh the source comments, the figure list and the Excel table.
 
 Figure numbers changed on 12/08: Fig. 10 was removed, so the old Figs. 11, 12 and 13 are now Figs. 10, 11 and 12. The Excel sourcing table and `notes/paper/figures-in-paper.md` still use the old numbers until they are refreshed.
 
@@ -18,10 +18,15 @@ Figure numbers changed on 12/08: Fig. 10 was removed, so the old Figs. 11, 12 an
    - The 17 comments (16 Richard's, one Candace's): all dealt with, except the rubric-definitions bracket (Candace) and the two equation comments (item 2).
    - The 71 suggested edits: done 12/09. Rob accepted 51 and declined 10 (by question card); the rest were already in or moot. Two became rules for the whole paper: no contractions, and double quotation marks throughout. Each one's outcome is in `notes/paper/richard-suggestions-2026-12-08.md`.
    - The result is in `Image Generation Tech Paper 2026-12-09.docx`, now the working copy.
-2. Proofread and verify the equations. Make sure they and the text around them are clear, and that every variable has a good, meaningful letter or name. This includes Richard's two comments: [m] "what does s stand for?" (equation 1) and [p] "What is def?" (the deff in equation 2).
-   - The math was checked on 12/08 and is right. Claude's proposed renames, not yet approved or applied: in (1) call the set of rubric items R, not I, and say what U and s are; in (2) write D for the design effect and spell it out; in (3) use r, not h, for retries per rejection; (4) unchanged.
-   - Do it in the same pass as items 4 and 13, because the numbers in (2) to (4) change with the new ratings.
-3. Cover time, if we haven't: maybe a graph like the cost breakdown. Point to make: time and cost may change, but the proportions are likely to carry.
+2. 🌗 Proofread and verify the equations. Make sure they and the text around them are clear, and that every variable has a good, meaningful letter or name. This includes Richard's two comments: [m] "what does s stand for?" (equation 1) and [p] "What is def?" (the deff in equation 2).
+   - (12/15) Letters and wording done, in `Image Generation Tech Paper 2026-12-15.docx` (a copy of the 12-09 paper; nothing else in it changed). In (1): p for "passes" (was s), k for a rubric item (was x), R for the set of items (was I), plus what U means and a definition of the usable rate u. In (2): D for the design effect (was "deff"). In (3): r for retries per rejection (was h). In (4): the starred u is gone and the equation is the condition itself, u_H > u_A C_H / C_A, with cost per usable diagram (C/u) defined just before it.
+   - Rob to vet and tweak. `notes/paper/equations-guide-2026-12-15.md` explains each equation: what it says, why it is in the paper, every letter, and where each number comes from. Each changed equation and sentence in the Word file has a comment by "Claude (equations)" with the old wording (8 comments); delete them once vetted.
+   - Still to do: the numbers in (1) to (4) change with the new ratings, in the same pass as items 4 and 13.
+3. 🌗 Cover time, if we haven't: maybe a graph like the cost breakdown. Point to make: time and cost may change, but the proportions are likely to carry.
+   - (12/15) Measured from the event-log timestamps, which the cost work had already frozen; no ratings involved, so it does not wait on Candace. Everything is in `notes/paper/time_breakdown/` (README, scripts, numbers, figure).
+   - The figure, `time_breakdown/figures/time_by_activity.png`, is the twin of Fig. 3: same 352 runs, same five activities and six phase bands, in minutes. A run takes 7.0 minutes on average; a single call with no agent takes 19 seconds.
+   - The finding: time and money go to opposite halves of the run. Phases 1-3 take 65% of the time and 39% of the cost. Image generation is 41% of the cost and 7% of the time. Checking and fixing is 37% of the time and 36% of the cost.
+   - Waiting on Rob: okay the figure, where it goes (after Fig. 4 in Cost Breakdown, or in Gemini versus GPT where the old Fig. 10 was), and the paragraph's wording. Not in the paper yet.
 4. Update all tables and figures based on the new ratings. Confirmed 12/08: the new ratings are in the EDEE Batch Testing sheet, same tabs and columns. Against the 2026-10-28 copy the figures use, a rating changed on 39 of 55 runs in 2026-09-09 Gemini, 31 of 55 in 2026-09-10 GPT and 33 of 55 in 2026-09-28 no agent, including scaffold Artistic Style ratings on the first two. 2026-09-23 Gemini+Rubrics has not changed at all. To do: take a fresh copy, rerun every quality number, figure and Table 1, and update the text.
 5. ✔ for now (12/08). Which tabs the data came from: not in the text. Each figure caption and the table caption in 08c carries a Word comment (author "Data source") naming the tabs, with the link to the sheet, so Candace can go straight to the source. 11 comments. They have to be refreshed after items 4 and 13 change which tabs the rubric figures use.
 6. ✔ (12/08) It was Fig. 1. The human blocks have their own shade, a fourth brightness, and the legend says "Reviewer or inspector agent". In 08c.
