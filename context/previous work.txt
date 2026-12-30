@@ -223,63 +223,26 @@
 - Resume a finished job
   - any completed job can be reopened at the final review: either overwrite it (the old
     result is backed up first) or save the round as a new job
-  - the run's state is rebuilt from the stored transcript, so it works on any job that has
-    a transcript and a final image, and it recovers which art style was used
-  - if the round ends without a repaint - approved as is, nobody answered, or stopped - the
-    job keeps its previous illustration and report, and costs nothing
+  - the run's state is rebuilt from the stored transcript
   - the gatekeeper now picks the lightest route that will do the job, explains it, and gets
-    the human's agreement:
-    - spot edit: a separate image-editor agent changes only the named details and keeps the
-      rest of the picture. Measured the drift (1.8% of pixels after three edits) and the
-      gatekeeper warns about it once two have been done in a row
-    - repaint over the same base diagram
-    - redraw the base diagram itself: the description is amended, the code revised, the
-      diagram re-inspected and re-reviewed by the human, and then the finished illustration
-      is either kept as it was or repainted over the new diagram
-  - a redraw revises the approved code rather than starting from scratch, and restores the
-    description phase 3 actually used so phase 4's additions don't leak backwards
+    the human's agreement: spot edit, repaint over the same base diagram, or redraw the base diagram
 - Custom art styles
-  - describe a style in your own words: a small separate workflow converts it into the same
-    two prompt strings a built-in style has, checks it against the fixed rules (white
-    background, no photorealism, the diagram owns the camera, child-appropriate) and reports
-    anything it had to drop
-  - three new presets: emoji, paper cut-out, colored pencil - eight in all
-  - style chooser is now picture tiles with a larger preview on hover; generated a preview
-    image of the same subject in every style
+  - describe a style in your own words
+  - three new presets: emoji, paper cut-out, colored pencil
+  - style chooser is now picture tiles with a larger preview on hover
 - Every image version is now kept
-  - each render is stored as its own version with a manifest, instead of every render
-    overwriting one file; the accepted diagram and released illustration move into place
-    rather than being duplicated
   - the frontend pages through every version of a job, marks which were rejected, and can
-    download any of them - so a rejected version can be reused (Candace's request)
+    download any of them - so a rejected version can be reused
 - The bucket becomes the record when a job ends
   - a job record is written at the end and the database copy expires a day later
-  - runs that crashed with nobody watching are archived by a sweep that rides along with
-    normal traffic - no timer, no scheduler
-  - one-off backfill so expiry could be switched on without losing older jobs
   - a job whose database copy has expired is read back from the bucket and still displays
-- n8n tooling, so the workflows stop being opaque
-  - backup script pulls every live workflow into the repo and into a timestamped local
-    snapshot, and logs the version ids each run
-  - every node now carries a one-line "road sign" - section, what it is, context, and its
-    wiring - generated from the live graph and written back as a draft, verified not to
-    change anything else
-  - structure map of the 270-node main workflow: conventions, phase-by-phase flow, the
-    three retry loops and their counters, the places that reach back to nodes by name, the
-    detached templates, and known issues
-  - script to push config.js into the config node as a draft
-  - re-runnable patch scripts for each new circuit, so a published workflow can be rebuilt
-  - hardened the key-redaction hook; a failed rewrite used to pass silently
-- Three silent bugs found and fixed
-  - typing never actually extended a review gate: the "still here" signal had no matching
-    branch, so the run quietly ended at the gate. This is what had forced the 30-second
-    review mode to be disabled; it works now
-  - two switches were testing fields no agent ever produced
-- Frontend readability (Candace's request): larger text throughout, with explicit sizes for
+- n8n tooling & access for Claude
+  - backup script pulls every live workflow into the repo and logs the version ids each run, and another to push js files from repo into the config node as a draft.
+  - every node now carries a on-graph one-line description
+  - structure map of the 270-node main workflow
+  - hardened the key-redaction hook
+- small bugfixes
+- Frontend readability: larger text throughout, with explicit sizes for
   everything the framework draws, narrower side margins, and clearer review wording
-- Process
-  - running agenda file for the weekly meeting
-  - Candace's 11/17 and 11/24 request lists captured as tracked items
-  - built a topic index over config.js recording where its own instructions contradict each
-    other (how artistic the base diagram should be, realistic object scale, the shared
-    mission/rubric text)
+
+*December
