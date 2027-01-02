@@ -12,7 +12,7 @@ Rob's notes from the meeting, in his order. All of it is to be done as soon as p
 
 Order of work (Rob, 12/30): first everything that does not wait on Candace, except the equations; then the equations (item 2); then everything for Candace goes to her in one batch.
 
-Working copy since 1/1: `Image Generation Tech Paper 2027-01-01.docx` (the combined figure went in as Fig. 13 in the 12-31 copy).
+Working copy since 1/1 evening: `Image Generation Tech Paper 2027-01-01b.docx`, made from the 01-01 copy after Rob retouched the time paragraph and the Limitations sentence in it (the combined figure went in as Fig. 13 in the 12-31 copy). In 01-01b: Fig. 13 redrawn with a key under each panel whose bars have a darker and a lighter part (agent run / human-requested retries; mathematical accuracy / artistic style; machine time / a person's time) and a shorter note; two new sentences in the time paragraph giving the person's own time per usable diagram (9 / 1 / 3 min), marked "Claude (new text)" for Rob to vet. The paper is now 21 pages.
 
 Still to do (12/31): Rob: vet the six passages marked "Claude (new text)" in the paper (three from 12/30, the Fig. 13 caption, the new paragraph on time after equation 4, and the new sentence in Limitations); then verify the references, read through, and last vet the equation letters (2). Candace, in one batch: the two-raters sentence, the two rubric definitions, the August-runs bracket, the textbook counts (for the new Fig. 11), and the other questions in `next meeting items.md`.
 
