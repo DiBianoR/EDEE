@@ -25,7 +25,7 @@ These go out with the daily update email; they don't wait for Tuesday. Figure nu
 - Candace: should each generated image be marked as Gemini or GPT? Fig. 7's six cereal boxes were all rendered by the GPT image model and the caption doesn't say so. Rob doesn't think it matters: the planning agents pick the theme before any image model runs.
 - Candace: the Introduction had a placeholder, "(authors, date)", after "these visuals often lack the technical accuracy needed for domains like mathematics and science". It now cites the blinded paper with the technical details of the earlier image trials (reference [9], which was [16]). Is that the paper she meant?
 - Candace: a reference for Coteach was added, the web page at coteach.ai. Does she have a better one, such as a paper?
-- Candace: for the textbook illustrations she rated (her 12/08 email), how many illustrations were there, and how many passed all six items? We need both to draw them next to EDEE.
+- Candace: for the textbook illustrations she rated (her 12/08 email), how many illustrations were there, and how many passed all six items? We need both to draw them next to EDEE. (12/30: her six pass rates are now in the paper as the grey bars of the new Fig. 11, which replaced Table 1; the counts would add whiskers and an "all six" bar. Also ask whether "the illustrations currently in the textbook" is the right description, and which textbook.)
 - Candace: is the double-check of 2026-09-23 Gemini+Rubrics finished? On 12/26 the sheet showed new ratings on 54 of its 55 runs, and the paper's numbers and figures were rerun on them (107 rated runs). If she changes anything more, the rerun has to be repeated.
 - Candace: the Limitations paragraph still says "No image in our batch was scored independently by two raters, so we do not report inter-rater reliability." Two coders have now been over every rating. Did they rate independently before discussing, and is there an agreement figure we can report? What should the sentence say? There is a comment on it in the 12-26 copy.
 
@@ -36,7 +36,7 @@ Cross each off when it's answered, and carry the answer into `paper to-do.md`.
 Candace answered the 12/03 batch on 12/07, and her answers are in `paper to-do.md`. Closed: Fig. 6 stays as it is, Fig. 8 is okay, Fig. 12 keeps its title, and error bars go on every graph as standard error of the mean. Still open:
 
 - Candace: Fig. 11 stays and Table 1 is out of the paper (12/08). 5.1 now says the five categories in Fig. 11 are an early version of the rubric. Is that okay with her?
-- Candace: artistic style ratings for the scaffolds (Fig. 5). On 12/07 she said later that day; not in the sheet as of 12/08. Without them the scaffold dot for Artistic style stays off the graph.
+- ~~Candace: artistic style ratings for the scaffolds (Fig. 5).~~ Answered: they were in the sheet by 12/26 (28.7% pass on the Gemini tabs), and Fig. 5 now shows the scaffold dot.
 - Candace, asked with the 12/03 draft and not answered: the two rubric definitions (Support Context Understanding, Support Context-Math Connection).
 
 ## To mention or show
